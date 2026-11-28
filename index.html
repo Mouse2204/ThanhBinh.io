@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Lê Thanh Bình — Data Engineer</title>
+<title>Le Thanh Binh — Spatial Data Systems Researcher &amp; Data Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500&family=Cabinet+Grotesk:wght@400;700;800;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
@@ -23,7 +23,7 @@ a{color:var(--c1);text-decoration:none;transition:color .2s}a:hover{color:#fff}
 #nav{position:fixed;inset:0 0 auto;z-index:900;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 2.5rem;background:rgba(4,7,13,.88);backdrop-filter:blur(20px);border-bottom:1px solid var(--brd);transition:transform .4s}
 #nav.up{transform:translateY(-100%)}
 .nlogo{font-family:var(--sans);font-size:.92rem;font-weight:900;color:var(--c1);cursor:none}.nlogo em{font-style:normal;color:var(--txt)}
-.nlinks{display:flex;gap:1.8rem;list-style:none}
+.nlinks{display:flex;gap:1.5rem;list-style:none}
 .nlinks a{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt);position:relative;cursor:none}
 .nlinks a::after{content:'';position:absolute;bottom:-3px;left:0;width:0;height:1px;background:var(--c1);transition:width .25s}
 .nlinks a:hover{color:var(--head)}.nlinks a:hover::after{width:100%}
@@ -38,7 +38,7 @@ a{color:var(--c1);text-decoration:none;transition:color .2s}a:hover{color:#fff}
 .hgrid{position:absolute;inset:0;z-index:0;background-image:linear-gradient(rgba(0,240,208,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,240,208,.03) 1px,transparent 1px);background-size:72px 72px}
 .hglow{position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse 55% 55% at 50% 50%,rgba(0,240,208,.05) 0%,transparent 70%),radial-gradient(ellipse 35% 40% at 20% 30%,rgba(41,121,255,.07) 0%,transparent 60%),radial-gradient(ellipse 30% 35% at 80% 70%,rgba(162,89,255,.06) 0%,transparent 60%)}
 .hb{position:relative;z-index:10;text-align:center;padding:0 1.5rem}
-.hsup{font-family:var(--mono);font-size:.68rem;color:var(--c1);letter-spacing:.28em;text-transform:uppercase;margin-bottom:1.4rem;display:flex;align-items:center;justify-content:center;gap:.8rem;opacity:0;animation:up .7s .1s both}
+.hsup{font-family:var(--mono);font-size:.68rem;color:var(--c1);letter-spacing:.26em;text-transform:uppercase;margin-bottom:1.4rem;display:flex;align-items:center;justify-content:center;gap:.8rem;opacity:0;animation:up .7s .1s both}
 .hsup::before,.hsup::after{content:'';width:36px;height:1px;background:var(--c1);opacity:.4}
 .hname{font-family:var(--sans);font-size:clamp(3rem,8vw,6.5rem);font-weight:900;color:var(--head);line-height:.95;letter-spacing:-.03em;margin-bottom:.6rem;opacity:0;animation:up .7s .25s both}
 .hname mark{background:none;color:transparent;-webkit-text-stroke:1.5px var(--c1)}
@@ -71,7 +71,7 @@ a{color:var(--c1);text-decoration:none;transition:color .2s}a:hover{color:#fff}
 .portal-wrap{max-width:1080px;margin:0 auto;padding:0 2rem}
 .portal-hd{text-align:center;margin-bottom:4rem}
 .portal-title{font-family:var(--sans);font-size:clamp(1.9rem,4vw,2.9rem);font-weight:900;color:var(--head);letter-spacing:-.02em;margin-bottom:.6rem}
-.portal-sub{color:var(--txt);font-size:.85rem;max-width:440px;margin:0 auto}
+.portal-sub{color:var(--txt);font-size:.85rem;max-width:460px;margin:0 auto}
 .portal-cards{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
 .pcard{position:relative;border-radius:14px;overflow:hidden;min-height:460px;display:flex;flex-direction:column;background:var(--surf);border:1px solid var(--brd);cursor:none;transition:border-color .3s,box-shadow .35s}
 .pcard:hover{border-color:rgba(0,240,208,.35);box-shadow:0 28px 90px rgba(0,240,208,.09)}
@@ -100,28 +100,28 @@ a{color:var(--c1);text-decoration:none;transition:color .2s}a:hover{color:#fff}
 .sc{background:var(--surf);border:1px solid var(--brd);border-radius:8px;padding:1.4rem;text-align:center;position:relative;overflow:hidden;transition:border-color .25s,transform .25s}
 .sc:hover{border-color:rgba(0,240,208,.4);transform:translateY(-3px)}
 .sc::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,240,208,.12),transparent 55%);opacity:0;transition:opacity .25s}.sc:hover::before{opacity:1}
-.snum{font-family:var(--sans);font-size:2.3rem;font-weight:900;color:var(--c1);line-height:1;margin-bottom:.3rem}.slbl{font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--txt)}
-#exp-s{padding:6rem 0;background:var(--bg)}
-.tl{position:relative;padding-left:2.5rem}.tl::before{content:'';position:absolute;left:.5px;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,var(--c1),var(--brd) 60%,transparent)}
-.ti{position:relative;padding-bottom:3.5rem}.ti::before{content:'';position:absolute;left:-2.5rem;top:8px;width:10px;height:10px;border-radius:50%;background:var(--c1);box-shadow:0 0 14px rgba(0,240,208,.6);transform:translateX(calc(-50% + 1px))}
+.snum{font-family:var(--sans);font-size:2.1rem;font-weight:900;color:var(--c1);line-height:1;margin-bottom:.3rem}.slbl{font-size:.63rem;letter-spacing:.09em;text-transform:uppercase;color:var(--txt)}
+#pub-s{padding:6rem 0;background:var(--bg);border-top:1px solid var(--brd)}
+.pub-list{display:flex;flex-direction:column;gap:1.3rem}
+.pub-card{background:var(--surf);border:1px solid var(--brd);border-radius:10px;padding:1.7rem 1.9rem;position:relative;transition:border-color .25s,transform .25s}
+.pub-card:hover{border-color:rgba(0,240,208,.35);transform:translateY(-2px)}
+.pub-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:.55rem}
+.pub-venue{font-size:.66rem;letter-spacing:.11em;text-transform:uppercase;color:var(--c1);background:rgba(0,240,208,.08);border:1px solid rgba(0,240,208,.22);padding:.18rem .58rem;border-radius:4px}
+.pub-title{font-family:var(--sans);font-size:1.08rem;font-weight:800;color:var(--head);line-height:1.35;margin-bottom:.35rem}
+.pub-auth{font-size:.77rem;color:var(--txt2);margin-bottom:.65rem}
+.pub-desc{font-size:.81rem;color:var(--txt);line-height:1.76;margin-bottom:.85rem}
+#exp-s{padding:6rem 0;background:var(--bg2)}
+.tl{position:relative;padding-left:2.5rem}.tl::before{content:'';position:absolute;left:.5px;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,var(--c1),var(--brd) 75%,transparent)}
+.ti{position:relative;padding-bottom:3.2rem}.ti:last-child{padding-bottom:0}.ti::before{content:'';position:absolute;left:-2.5rem;top:8px;width:10px;height:10px;border-radius:50%;background:var(--c1);box-shadow:0 0 14px rgba(0,240,208,.6);transform:translateX(calc(-50% + 1px))}
 .tdate{font-size:.7rem;color:var(--c1);letter-spacing:.1em;margin-bottom:.35rem}.trole{font-family:var(--sans);font-size:1.1rem;font-weight:800;color:var(--head);margin-bottom:.15rem;letter-spacing:-.01em}
 .tco{font-size:.78rem;color:var(--txt);margin-bottom:.9rem}.tlist{list-style:none}.tlist li{position:relative;padding-left:1.1rem;margin-bottom:.45rem;font-size:.81rem;line-height:1.7}.tlist li::before{content:'▸';position:absolute;left:0;color:var(--c1);font-size:.63rem;top:4px}
-#edu-s{padding:6rem 0;background:var(--bg2)}
-.ecard{background:var(--surf);border:1px solid var(--brd);border-radius:8px;padding:2rem;display:grid;grid-template-columns:56px 1fr;gap:1.4rem;align-items:start;max-width:660px;transition:border-color .25s;margin-bottom:2.5rem}.ecard:hover{border-color:rgba(0,240,208,.3)}
+#edu-s{padding:6rem 0;background:var(--bg)}
+.ecard{background:var(--surf);border:1px solid var(--brd);border-radius:8px;padding:2rem;display:grid;grid-template-columns:56px 1fr;gap:1.4rem;align-items:start;max-width:780px;transition:border-color .25s;margin-bottom:2.5rem}.ecard:hover{border-color:rgba(0,240,208,.3)}
 .eico{width:56px;height:56px;background:rgba(0,240,208,.07);border:1px solid rgba(0,240,208,.18);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--c1);font-size:22px}
-.edeg{font-family:var(--sans);font-size:1rem;font-weight:800;color:var(--head);margin-bottom:.2rem}.esch{color:var(--c1);font-size:.73rem;margin-bottom:.3rem}.eyr{color:var(--txt);font-size:.7rem;margin-bottom:.7rem}.ecrs{font-size:.8rem;line-height:1.75}.ecrs em{color:var(--c1);font-style:normal}
-.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
-.cert{display:flex;gap:.8rem;align-items:flex-start;background:var(--surf);border:1px solid var(--brd);border-radius:8px;padding:1rem 1.2rem;transition:border-color .2s}.cert:hover{border-color:rgba(0,240,208,.25)}.cert i{color:var(--c1);font-size:15px;margin-top:2px;flex-shrink:0}.cert span{font-size:.8rem;line-height:1.6}
+.edeg{font-family:var(--sans);font-size:1.05rem;font-weight:800;color:var(--head);margin-bottom:.2rem}.esch{color:var(--c1);font-size:.75rem;margin-bottom:.3rem}.eyr{color:var(--txt2);font-size:.74rem;margin-bottom:.7rem}.ecrs{font-size:.8rem;line-height:1.75}.ecrs em{color:var(--c1);font-style:normal}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}
+.cert{display:flex;gap:.8rem;align-items:flex-start;background:var(--surf);border:1px solid var(--brd);border-radius:8px;padding:1rem 1.2rem;transition:border-color .2s}.cert:hover{border-color:rgba(0,240,208,.25)}.cert i{color:var(--c1);font-size:15px;margin-top:3px;flex-shrink:0}.cert span{font-size:.8rem;line-height:1.6}
 #contact-s{padding:6rem 0;background:var(--bg)}
-.ctg{display:grid;grid-template-columns:1fr 1fr;gap:4rem}.cti p{line-height:1.85;margin-bottom:1.8rem;font-size:.84rem}
-.ctl{list-style:none}.ctl li{display:flex;align-items:center;gap:.9rem;padding:.8rem 0;border-bottom:1px solid var(--brd)}.ctl li:last-child{border:none}
-.ctlico{width:38px;height:38px;flex-shrink:0;background:rgba(0,240,208,.07);border:1px solid rgba(0,240,208,.15);border-radius:6px;display:flex;align-items:center;justify-content:center;color:var(--c1);font-size:14px}
-.ctllbl{font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;color:var(--txt);display:block;margin-bottom:.1rem}.ctlval{font-size:.83rem;color:var(--head)}.ctlval a{color:var(--txt2)}.ctlval a:hover{color:var(--c1)}
-.cform{display:flex;flex-direction:column;gap:.9rem}.frow{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
-.ff{display:flex;flex-direction:column;gap:.35rem}.ff label{font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;color:var(--txt)}
-.ff input,.ff textarea{background:var(--surf);border:1px solid var(--brd);border-radius:5px;color:var(--head);font-family:var(--mono);font-size:.81rem;padding:.65rem .9rem;outline:none;resize:none;transition:border-color .2s;cursor:none}
-.ff input:focus,.ff textarea:focus{border-color:rgba(0,240,208,.4)}.ff textarea{height:120px}
-#fok{font-size:.75rem;color:var(--c1);display:none;font-family:var(--mono);letter-spacing:.06em}
 .sub-hero{padding:120px 0 70px;background:var(--bg2);border-bottom:1px solid var(--brd);position:relative;overflow:hidden}
 .sub-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 50% 0%,rgba(0,240,208,.06) 0%,transparent 70%)}
 .sub-hero.proj::before{background:radial-gradient(ellipse 60% 60% at 50% 0%,rgba(41,121,255,.07) 0%,transparent 70%)}
@@ -132,7 +132,7 @@ a{color:var(--c1);text-decoration:none;transition:color .2s}a:hover{color:#fff}
 .sub-title{font-family:var(--sans);font-size:clamp(2.5rem,6vw,5rem);font-weight:900;color:var(--head);letter-spacing:-.03em;line-height:.95;margin-bottom:1rem}
 .sub-title mark{background:none;color:transparent;-webkit-text-stroke:1.5px var(--c1)}
 .sub-title.proj mark{-webkit-text-stroke:1.5px var(--c2)}
-.sub-desc{color:var(--txt2);max-width:560px;font-size:.92rem;line-height:1.85;margin-bottom:2rem}
+.sub-desc{color:var(--txt2);max-width:600px;font-size:.92rem;line-height:1.85;margin-bottom:2rem}
 .sub-stats{display:flex;gap:2.5rem;flex-wrap:wrap}
 .sst-n{font-family:var(--sans);font-size:2rem;font-weight:900;color:var(--c1);line-height:1}.sst-l{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--txt);margin-top:.2rem}
 .sub-stats.proj .sst-n{color:var(--c2)}
@@ -185,14 +185,14 @@ a{color:var(--c1);text-decoration:none;transition:color .2s}a:hover{color:#fff}
 .stag{font-family:var(--mono);font-size:.65rem;color:var(--c1);letter-spacing:.22em;text-transform:uppercase;margin-bottom:.7rem;display:flex;align-items:center;gap:.7rem}
 .stag::after{content:'';flex:1;height:1px;background:var(--brd)}
 .stitle{font-family:var(--sans);font-size:clamp(1.9rem,4vw,2.9rem);font-weight:900;color:var(--head);letter-spacing:-.02em;margin-bottom:.8rem;line-height:1.05}
-.ssub{color:var(--txt);max-width:540px;margin-bottom:3rem;font-size:.85rem}
+.ssub{color:var(--txt);max-width:580px;margin-bottom:3rem;font-size:.85rem}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .65s,transform .65s}.rv.on{opacity:1;transform:none}
 footer{background:var(--bg2);border-top:1px solid var(--brd);padding:2.5rem;text-align:center}
 .ftc{font-size:.7rem;color:var(--txt);margin-bottom:1rem;letter-spacing:.05em}
 .fts{display:flex;gap:.8rem;justify-content:center}
 .fta{width:36px;height:36px;border-radius:4px;background:var(--surf);border:1px solid var(--brd);display:flex;align-items:center;justify-content:center;color:var(--txt);font-size:14px;transition:all .2s}.fta:hover{color:var(--c1);border-color:rgba(0,240,208,.35)}
 body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.018;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-@media(max-width:768px){#nav{padding:0 1rem}.nlinks{display:none}.abg,.ctg,.domain-grid{grid-template-columns:1fr;gap:2rem}.frow,.portal-cards{grid-template-columns:1fr}body{cursor:auto}#cd,#cr{display:none}}
+@media(max-width:768px){#nav{padding:0 1rem}.nlinks{display:none}.abg,.domain-grid{grid-template-columns:1fr;gap:2rem}.portal-cards{grid-template-columns:1fr}body{cursor:auto}#cd,#cr{display:none}}
 
 /* CONTACT LINKS */
 .clink{display:flex;align-items:center;gap:.9rem;background:var(--surf);border:1px solid var(--brd);border-radius:8px;padding:.9rem 1.1rem;transition:border-color .2s,transform .2s;color:inherit;text-decoration:none}
@@ -224,11 +224,12 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9998;o
   <div class="nlogo" onclick="goPage('home')">ltb<em>.dev</em></div>
   <ul class="nlinks" id="navHome">
     <li><a href="javascript:void(0)" onclick="scrollToId('about-s')">About</a></li>
+    <li><a href="javascript:void(0)" onclick="scrollToId('pub-s')">Research</a></li>
     <li><a href="javascript:void(0)" onclick="scrollToId('portal')">Explore</a></li>
     <li><a href="javascript:void(0)" onclick="scrollToId('exp-s')">XP</a></li>
     <li><a href="javascript:void(0)" onclick="scrollToId('edu-s')">Edu</a></li>
-    <li><a href="javascript:void(0)" onclick="scrollToId('contact-s')">Contact</a></li>
     <li><a href="javascript:void(0)" onclick="scrollToId('roadmap')">Roadmap</a></li>
+    <li><a href="javascript:void(0)" onclick="scrollToId('contact-s')">Contact</a></li>
   </ul>
   <div id="navBack" style="display:none"><a class="nback" href="javascript:void(0)" onclick="goPage('home')"><i class="fa fa-arrow-left"></i> Back</a></div>
   <a href="https://github.com/Mouse2204" target="_blank" class="nbtn"><i class="fab fa-github" style="margin-right:.35rem"></i>GitHub</a>
@@ -239,29 +240,92 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9998;o
 <section id="hero">
   <div class="hgrid"></div><div class="hglow"></div><canvas id="agC"></canvas>
   <div class="hb">
-    <div class="hsup">Data Engineer &amp; ML Researcher</div>
+    <div class="hsup">Spatial Data Systems Researcher &amp; Data Engineer</div>
     <h1 class="hname">LÊ THANH <mark>BÌNH</mark></h1>
     <div class="hrole"><span id="typed"></span><span class="blink">_</span></div>
     <div class="hcta">
-      <a href="javascript:void(0)" onclick="scrollToId('portal')" class="btn btnp"><i class="fa fa-compass"></i> Explore Work</a>
-      <a href="javascript:void(0)" onclick="scrollToId('contact-s')" class="btn btno"><i class="fa fa-paper-plane"></i> Get In Touch</a>
+      <a href="javascript:void(0)" onclick="scrollToId('pub-s')" class="btn btnp"><i class="fa fa-book-open"></i> Research &amp; Papers</a>
+      <a href="javascript:void(0)" onclick="scrollToId('portal')" class="btn btno"><i class="fa fa-compass"></i> Explore Stack</a>
       <a href="https://github.com/Mouse2204" target="_blank" class="btn btno"><i class="fab fa-github"></i> GitHub</a>
     </div>
   </div>
   <div class="sarr"><span>Scroll</span><i class="fa fa-chevron-down"></i></div>
 </section>
 <div id="ticker"><div class="tick-outer"><div class="tick-track" id="t1"></div><div class="tick-track" id="t2"></div></div></div>
+
+<section id="about-s"><div class="wrap">
+  <div class="stag">01 — About</div><h2 class="stitle">Bridging Rigorous Spatial Indexing<br>&amp; Production Data Systems</h2>
+  <div class="abg rv">
+    <div class="abt">
+      <p>I am a final-year <em>B.Eng. (Honours) Candidate in Computer Engineering</em> (100% English-taught OISP program) at <b>Ho Chi Minh City University of Technology (HCMUT, VNU-HCM)</b>, graduating in June 2027 (GPA: <b>8.13/10.0 — 3.4/4.0</b>).</p>
+      <p>My research specialises in <em>Spatial Big Data</em>, <em>Spatial-Semantic Databases</em>, <em>Filtered Approximate Nearest Neighbor Search (ANNS)</em>, and <em>Memory-Conscious Indexing</em>—combining certified mathematical bounds with cache-resident C++/OpenMP/AVX2 and vectorised storage engines, alongside production Lakehouse engineering at <b>Ampere Computing</b> (&gt;1 TB Databricks/Delta Lake telemetry).</p>
+      <p><b>Academic Goal:</b> Pursuing a <em>Master of Philosophy (MPhil, 2027–2028)</em> with the long-term ambition of continuing into a <b>PhD</b> and an academic research and teaching career in <b>Big Data &amp; Geospatial Data Systems</b>.</p>
+      <ul class="abl">
+        <li><span class="k">Location</span><span class="v">Ho Chi Minh City, Vietnam</span></li>
+        <li><span class="k">University</span><span class="v">HCMUT (VNU-HCM) · Honours OISP (Exp. Jun 2027)</span></li>
+        <li><span class="k">Email</span><span class="v"><a href="mailto:letb2204@gmail.com">letb2204@gmail.com</a> · <a href="mailto:binh.lethanhh@hcmut.edu.vn">binh.lethanhh@hcmut.edu.vn</a></span></li>
+        <li><span class="k">Phone</span><span class="v">+84 768 778 942</span></li>
+        <li><span class="k">GitHub</span><span class="v"><a href="https://github.com/Mouse2204" target="_blank">github.com/Mouse2204</a></span></li>
+        <li><span class="k">LinkedIn</span><span class="v"><a href="https://www.linkedin.com/in/l%C3%AA-thanh-b%C3%ACnh-863431359/" target="_blank">linkedin.com/in/le-thanh-binh</a></span></li>
+      </ul>
+    </div>
+    <div class="stats">
+      <div class="sc"><div class="snum">8.13</div><div class="slbl">GPA / 10.0 (3.4/4.0)</div></div>
+      <div class="sc"><div class="snum">6.08M</div><div class="slbl">Pts/s 3D Hilbert Stream</div></div>
+      <div class="sc"><div class="snum">81.2</div><div class="slbl">QPS · 3DGS Retrieval Pilot</div></div>
+      <div class="sc"><div class="snum">&gt;1 TB</div><div class="slbl">Delta Lake Telemetry</div></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="pub-s"><div class="wrap">
+  <div class="stag rv">02 — Publications &amp; Research</div><h2 class="stitle rv">Selected Research &amp; Systems</h2>
+  <p class="ssub rv">Peer-reviewed mathematical modelling, C++/AVX2 spatial stream processing, and certified 3D spatial-semantic retrieval on CPU workstations.</p>
+  <div class="pub-list rv">
+    <div class="pub-card">
+      <div class="pub-top">
+        <span class="pub-venue">Springer LNCS/LNAI Vol. 17147 · MIWAI 2026 · Published (Oral, Scopus)</span>
+        <a href="https://link.springer.com/chapter/10.1007/978-981-92-6513-8_25" target="_blank" class="btn btno" style="padding:.35rem .9rem;font-size:.66rem"><i class="fa fa-external-link-alt"></i> DOI: 10.1007/978-981-92-6513-8_25</a>
+      </div>
+      <div class="pub-title">A Physics-Informed and Energy-Based Framework for Countering Micro-Doppler Spoofing in UAV Radar Signatures</div>
+      <div class="pub-auth"><b style="color:var(--head)">Binh Le†</b>, Nhat Pham†, Binh Vo* &nbsp;(†Equal contribution / co-first author)</div>
+      <p class="pub-desc">Combined multi-order STFRFT ridges, discrete Energy-Minimising Splines (L-BFGS-B), circular phase-coherence metrics (MRL, PLV), and Riemannian geodesic distance (D = 0.081 genuine vs. 0.195 spoofed vs. 2.083 helicopter), achieving 99.75% Monte Carlo accuracy across 30,000 samples (10–30 dB SNR).</p>
+      <div class="ptags"><span class="ptag hi">Riemannian Splines</span><span class="ptag hi">STFRFT</span><span class="ptag">L-BFGS-B</span><span class="ptag lg">Monte Carlo Audit</span></div>
+    </div>
+
+    <div class="pub-card">
+      <div class="pub-top">
+        <span class="pub-venue">Completed Systems Manuscript · HCMUT Lab</span>
+      </div>
+      <div class="pub-title">SFC-STREAM: A Parallel In-Memory Stream Architecture for 3D Point Clouds with Adaptive Workload Partitioning</div>
+      <div class="pub-auth">In-Memory Spatial Indexing &amp; Stream Processing · <b style="color:var(--head)">C++ / OpenMP / AVX2</b></div>
+      <p class="pub-desc">Designed a two-level fused 16-order 3D Hilbert FSM encoder (52.08 Mpts/s) and contiguous sliding-window store (Sorted1DStateStore, LSD radix sort, 12-bit radix directory). Sustains 6.08 Mpts/s (8 workers) and 4.89 Mpts/s across 4,946 KITTI frames (601.2M LiDAR points) in 286.8 MB RAM—outperforming 9 baselines (Faster-LIO, Indexicon, ikd-Tree, Apache Sedona) with Theorem 1 zero-false-dismissal routing (66.3% dispatch cut) and Sticky LPT load balancing.</p>
+      <div class="ptags"><span class="ptag hi">C++ / OpenMP / AVX2</span><span class="ptag hi">3D Hilbert SFC</span><span class="ptag">Sticky LPT</span><span class="ptag lg">601.2M KITTI Points</span></div>
+    </div>
+
+    <div class="pub-card">
+      <div class="pub-top">
+        <span class="pub-venue" style="color:var(--c2);border-color:rgba(41,121,255,.35);background:rgba(41,121,255,.1)">Proposed MPhil Research Direction &amp; Pilot Engine (2027–2028)</span>
+      </div>
+      <div class="pub-title">3D-TAG + SC-RaBitQ: Conservative Geometry-Aware Graph Indexing &amp; Spatial Residual Quantization over 3D Gaussian Splatting</div>
+      <div class="pub-auth">Single-Node CPU Spatial-Semantic Retrieval · <b style="color:var(--head)">Zero GPU Cluster Dependency</b></div>
+      <p class="pub-desc">Decouples a compact Hot RAM Index (168–220 B/splat: Morton support-margin BVH + 3-layer portal graph + 70 B cell-centered 1-bit SC-RaBitQ records with squared 0-bit pruning) from a 40 B Cold FP32 Cholesky Sidecar for 0% geometric FNR/FPR. Pilot evaluation on 1.50M-splat ScanNet (d = 768) and ScanNet++ (d = 512) cuts runtime DRAM from 14.2 GB to 5.1 GB (8.5×–11× compression) while achieving 99.80% pruning, 81.2 QPS (33.0× over Brute Force), Recall@10 = 0.9150, and 99.43% 20-class 3D mIoU.</p>
+      <div class="ptags"><span class="ptag hi">Filtered ANNS</span><span class="ptag hi">3D Gaussian Splatting</span><span class="ptag">1-Bit Quantization</span><span class="ptag lg">SIMD POPCNT</span></div>
+    </div>
+  </div>
+</div></section>
+
 <section id="portal">
   <div class="portal-wrap">
-    <div class="portal-hd rv"><div class="stag" style="justify-content:center">Explore →</div><h2 class="portal-title">Two Paths to Explore</h2><p class="portal-sub">Hover to reveal the shape. Click to dive deep.</p></div>
+    <div class="portal-hd rv"><div class="stag" style="justify-content:center">03 — Explore Deeply →</div><h2 class="portal-title">Two Paths to Explore</h2><p class="portal-sub">Hover to reveal the shape. Click to inspect full engineering stack and open-source artifacts.</p></div>
     <div class="portal-cards rv">
       <div class="pcard" id="pc1" onclick="goPage('stack')">
         <canvas class="pcard-canvas" id="pcv1"></canvas>
         <div class="pcard-hint"><div class="pcard-hint-ico"><i class="fa fa-database"></i></div><div class="pcard-hint-txt">Hover to reveal</div></div>
         <div class="pcard-body">
-          <div class="pcard-tag">02 — Full Tech Stack</div><div class="pcard-title">Data Engineering<br>Infrastructure</div>
-          <p class="pcard-desc">End-to-end stack: streaming ingestion, distributed processing, lakehouse storage, spatial analytics, IoT edge, and cloud-native orchestration.</p>
-          <div class="pcard-nums"><div class="pcard-num"><span class="pcard-n">6</span><span class="pcard-nl">Domains</span></div><div class="pcard-num"><span class="pcard-n">30+</span><span class="pcard-nl">Technologies</span></div><div class="pcard-num"><span class="pcard-n">2yr</span><span class="pcard-nl">Active Use</span></div></div>
+          <div class="pcard-tag">Full Tech Stack</div><div class="pcard-title">Spatial &amp; Data Systems<br>Infrastructure</div>
+          <p class="pcard-desc">C++/OpenMP/AVX2 spatial indexing, Databricks/Delta Lakehouse storage, PostGIS &amp; Apache Sedona geospatial engines, Kafka/Flink streaming, and Kubernetes orchestration.</p>
+          <div class="pcard-nums"><div class="pcard-num"><span class="pcard-n">6</span><span class="pcard-nl">Domains</span></div><div class="pcard-num"><span class="pcard-n">30+</span><span class="pcard-nl">Technologies</span></div><div class="pcard-num"><span class="pcard-n">C++/Py</span><span class="pcard-nl">Core Stack</span></div></div>
           <span class="pcard-cta"><i class="fa fa-layer-group"></i> Explore Full Stack</span>
         </div>
       </div>
@@ -269,84 +333,79 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9998;o
         <canvas class="pcard-canvas" id="pcv2"></canvas>
         <div class="pcard-hint"><div class="pcard-hint-ico"><i class="fab fa-github"></i></div><div class="pcard-hint-txt">Hover to reveal</div></div>
         <div class="pcard-body">
-          <div class="pcard-tag">03 — GitHub Projects</div><div class="pcard-title">20 Open Source<br>Repositories</div>
-          <p class="pcard-desc">IoT streaming platforms, DeepFake detection, metadata ingestion frameworks, spatial data pipelines, and ML systems.</p>
-          <div class="pcard-nums"><div class="pcard-num"><span class="pcard-n">20</span><span class="pcard-nl">Repos</span></div><div class="pcard-num"><span class="pcard-n">4</span><span class="pcard-nl">Featured</span></div><div class="pcard-num"><span class="pcard-n">90%</span><span class="pcard-nl">ML Precision</span></div></div>
-          <span class="pcard-cta"><i class="fab fa-github"></i> Browse Projects</span>
+          <div class="pcard-tag">Research &amp; Open Source</div><div class="pcard-title">23+ Systems &amp; Research<br>Artifacts</div>
+          <p class="pcard-desc">3D spatial indexing engines, Springer LNCS/LNAI radar anti-spoofing, spatial data platforms, metadata-driven Lakehouse ingestion, and edge-to-cloud testbeds.</p>
+          <div class="pcard-nums"><div class="pcard-num"><span class="pcard-n">23+</span><span class="pcard-nl">Repos</span></div><div class="pcard-num"><span class="pcard-n">1</span><span class="pcard-nl">Springer Paper</span></div><div class="pcard-num"><span class="pcard-n">99.8%</span><span class="pcard-nl">Index Pruning</span></div></div>
+          <span class="pcard-cta"><i class="fab fa-github"></i> Browse Artifacts</span>
         </div>
       </div>
     </div>
   </div>
 </section>
-<section id="about-s"><div class="wrap">
-  <div class="stag">01 — About</div><h2 class="stitle">Builder at the Intersection of<br>Data, IoT &amp; Intelligence</h2>
-  <div class="abg rv">
-    <div class="abt">
-      <p>I'm a <em>Computer Engineering student</em> at <b>HCM City University of Technology (Bach Khoa)</b>, graduating 2027. My work lives at the intersection of <em>Streaming Data</em>, <em>Machine Learning</em>, and <em>IoT systems</em>.</p>
-      <p>I build end-to-end data pipelines from raw sensor ingestion at the edge to Gold Layer analytics — using Kafka, Spark, MinIO, Delta Lake, and Kubernetes. Currently researching <em>micro-Doppler signal processing</em> for drone detection at the HCMUT Lab.</p>
-      <p>Short-term: an <b>Intern Data Engineer</b> role on a real production system. Long-term: leading data infrastructure at scale.</p>
-      <ul class="abl">
-        <li><span class="k">Location</span><span class="v">Ho Chi Minh City, Việt Nam</span></li>
-        <li><span class="k">University</span><span class="v">HCMUT — Bach Khoa, exp. 2027</span></li>
-        <li><span class="k">Email</span><span class="v"><a href="/cdn-cgi/l/email-protection#e08c859482d2d2d0d4a0878d81898cce838f8d"><span class="__cf_email__" data-cfemail="412d2435237373717501262c20282d6f222e2c">[email&#160;protected]</span></a></span></li>
-        <li><span class="k">Phone</span><span class="v">0768 778 942</span></li>
-        <li><span class="k">GitHub</span><span class="v"><a href="https://github.com/Mouse2204" target="_blank">github.com/Mouse2204</a></span></li>
-        <li><span class="k">LinkedIn</span><span class="v"><a href="https://www.linkedin.com/in/thanhbinhdata" target="_blank">in/thanhbinhdata</a></span></li>
+
+<section id="exp-s"><div class="wrap">
+  <div class="stag rv">04 — Experience</div><h2 class="stitle rv">Research &amp; Industry Experience</h2>
+  <div class="tl rv">
+    <div class="ti">
+      <div class="tdate">Jun 2026 — Present</div>
+      <div class="trole">Data Engineer</div>
+      <div class="tco">Ampere Computing (Cloud-Native Server Semiconductor) · Ho Chi Minh City</div>
+      <ul class="tlist">
+        <li>Engineered production analytics storage and query infrastructure on <b style="color:var(--c1)">Databricks / Delta Lake</b> processing terabyte-scale (<b style="color:var(--c1)">&gt;1 TB</b>) silicon chip-flow telemetry across manufacturing and verification stages.</li>
+        <li>Architected the <b>Structured Data Pipeline (SDP)</b> engine and dimensional storage layouts optimised for high-concurrency cross-line analytical queries.</li>
+        <li>Built an automated <b>Data Quality &amp; Verification Framework</b> enforcing strict schema conformance, referential integrity, and statistical anomaly detection across high-volume streams.</li>
       </ul>
     </div>
-    <div class="stats">
-      <div class="sc"><div class="snum">20</div><div class="slbl">Public Repos</div></div>
-      <div class="sc"><div class="snum">90%</div><div class="slbl">DeepFake Accuracy</div></div>
-      <div class="sc"><div class="snum">40%</div><div class="slbl">Config Time Saved</div></div>
-      <div class="sc"><div class="snum">3yr</div><div class="slbl">OISP Scholarship</div></div>
+    <div class="ti">
+      <div class="tdate">Jul 2024 — Present</div>
+      <div class="trole">Undergraduate Research Assistant</div>
+      <div class="tco">Faculty of CSE, HCMUT (VNU-HCM) · Advisors: Prof. Thoai Nam &amp; Dr. Vo Tuan Binh</div>
+      <ul class="tlist">
+        <li><b>Core Research Responsibilities:</b> Conducted literature reviews and research gap analysis; formulated mathematical hypotheses and system architectures; curated large datasets (601.2M KITTI LiDAR points; 30,000-sample radar suites); and performed quantitative evaluation (P50/P99, Amdahl scaling, brute-force recall audits).</li>
+        <li><b>SFC-STREAM (C++ / OpenMP / AVX2):</b> Built a parallel in-memory 3D point-cloud stream engine sustaining <b style="color:var(--c1)">6.08 Mpts/s</b> in 286.8 MB RAM with Theorem 1 zero-false-dismissal routing and Sticky LPT load balancing (outperforming 9 baselines).</li>
+        <li><b>MIWAI 2026 (Springer LNCS/LNAI, Oral):</b> Co-first-authored a Riemannian spline &amp; STFRFT radar anti-spoofing framework achieving <b style="color:var(--c1)">99.75%</b> Monte Carlo accuracy across 10–30 dB SNR.</li>
+      </ul>
+    </div>
+    <div class="ti">
+      <div class="tdate">Dec 2025 — Mar 2026</div>
+      <div class="trole">Data Engineering Intern</div>
+      <div class="tco">VNTT (Vietnam National Transmission Technology Company) · Ho Chi Minh City</div>
+      <ul class="tlist">
+        <li>Optimised <b>spatial query and ETL pipelines</b> over urban and infrastructure datasets using <b style="color:var(--c1)">PostGIS</b> and <b style="color:var(--c1)">Apache Sedona</b>.</li>
+        <li>Architected a JSON-driven ingestion engine across PostgreSQL, MongoDB, REST APIs, and S3/MinIO with idempotent MERGE semantics (<b style="color:var(--c1)">0.00% duplicate rate</b> across 4 live feeds), cutting onboarding effort by <b style="color:var(--c1)">40%</b>.</li>
+      </ul>
     </div>
   </div>
 </div></section>
-<section id="exp-s"><div class="wrap">
-  <div class="stag rv">04 — Experience</div><h2 class="stitle rv">Work History</h2>
-  <div class="tl rv">
-    <div class="ti"><div class="tdate">Dec 2025 — Mar 2026</div><div class="trole">Data Engineer Intern</div><div class="tco">Vietnam Technology-Communications JSC (VNTT) · Ho Chi Minh City</div>
-      <ul class="tlist"><li>Built metadata-driven ingestion framework — cut config time by <b style="color:var(--c1)">40%</b>.</li><li>Optimised spatial data pipelines with PostGIS + MinIO.</li><li>Deployed Edge Computing using EdgeX Foundry with senior engineers.</li></ul></div>
-    <div class="ti"><div class="tdate">Jul 2024 — Present</div><div class="trole">Lab Assistant Researcher</div><div class="tco">HCM City University of Technology (HCMUT) · Ho Chi Minh City</div>
-      <ul class="tlist"><li>Researching micro-Doppler signal processing for drone detection.</li><li>Real-time analysis: Python, Kafka, Spark, Trino, MinIO on Raspberry Pi 4 / DHT22.</li><li>Analysing HTTP, CDN, DNS, MQTT, REST protocols to strengthen IoT security.</li></ul></div>
-  </div>
-</div></section>
+
 <section id="edu-s"><div class="wrap">
-  <div class="stag rv">05 — Education &amp; Certs</div><h2 class="stitle rv">Academic Background</h2>
+  <div class="stag rv">05 — Education &amp; Honours</div><h2 class="stitle rv">Academic Background</h2>
   <div class="rv">
-    <div class="ecard"><div class="eico"><i class="fa fa-graduation-cap"></i></div><div><div class="edeg">B.Eng — Computer Engineering</div><div class="esch">HCM City University of Technology (Bach Khoa — HCMUT)</div><div class="eyr">2023 — Expected 2027</div><div class="ecrs">Relevant: <em>Data Mining</em>, <em>Big Data</em>, <em>Distributed Systems</em>, <em>Data Structures &amp; Algorithms</em>.</div></div></div>
+    <div class="ecard"><div class="eico"><i class="fa fa-graduation-cap"></i></div><div><div class="edeg">B.Eng. in Computer Engineering (Honours / High-Quality Program)</div><div class="esch">Ho Chi Minh City University of Technology (HCMUT, VNU-HCM) · 100% English Medium (OISP)</div><div class="eyr">2023 — Expected Jun 2027 &nbsp;·&nbsp; Cumulative GPA: <b style="color:var(--c1)">8.13 / 10.0 (3.4 / 4.0)</b></div><div class="ecrs">Major: Modern Computing Systems. Core Coursework: <em>Data Structures &amp; Algorithms</em>, <em>Operating Systems</em>, <em>Mathematical Modelling</em>, <em>Probability &amp; Statistics</em>, <em>Data Mining</em>, <em>Big Data</em>, <em>Machine Learning</em>, <em>Distributed Systems</em>.</div></div></div>
     <div class="cgrid">
-      <div class="cert"><i class="fa fa-award"></i><span>OISP Scholarship — 3 consecutive years (2023–2026)</span></div>
-      <div class="cert"><i class="fa fa-language"></i><span>IELTS 6.0 Certificate (2023)</span></div>
-      <div class="cert"><i class="fa fa-users"></i><span>Soft Skills Certificate — OISP CAMP 2023 Organiser</span></div>
-      <div class="cert"><i class="fa fa-chalkboard-teacher"></i><span>Honors: Teaching Assistant — Soft Skills subject</span></div>
+      <div class="cert"><i class="fa fa-trophy"></i><span><b>Top 10 Finalist — VNPT AI Challenge 2025</b> (National AI Engineering Competition)</span></div>
+      <div class="cert"><i class="fa fa-lightbulb"></i><span><b>Top 10 Finalist — BK Innovation 2025</b> (HCMUT Research &amp; Innovation Competition)</span></div>
+      <div class="cert"><i class="fa fa-award"></i><span><b>OISP Merit &amp; Academic Incentive Scholarships</b> — Awarded across 4 semesters (3 OISP Merit; 1 Academic Incentive)</span></div>
+      <div class="cert"><i class="fa fa-chalkboard-teacher"></i><span><b>Outstanding Teaching Assistant</b> — Faculty of CSE / OISP, HCMUT (2024)</span></div>
+      <div class="cert"><i class="fa fa-globe-asia"></i><span><b>SSEAYP 2024 Youth Delegate Volunteer</b> (48th Ship for Southeast Asian &amp; Japanese Youth Program)</span></div>
+      <div class="cert"><i class="fa fa-language"></i><span><b>100% English Medium of Instruction</b> (4-yr OISP Honours; Official IELTS Academic scheduled Dec 2026)</span></div>
     </div>
-  </div>
-</div></section>
-<section id="contact-s" style="padding:6rem 0;background:var(--bg)"><div class="wrap">
-  <div class="stag rv">06 — Contact</div><h2 class="stitle rv">Get In Touch</h2>
-  <div class="rv" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem">
-    <a href="mailto:letb2204@gmail.com" class="clink"><div class="clico"><i class="fa fa-envelope"></i></div><div><span class="cllbl">Email</span><div class="clval">letb2204@gmail.com</div></div></a>
-    <a href="https://github.com/Mouse2204" target="_blank" class="clink"><div class="clico"><i class="fab fa-github"></i></div><div><span class="cllbl">GitHub</span><div class="clval">github.com/Mouse2204</div></div></a>
-    <a href="https://www.linkedin.com/in/thanhbinhdata" target="_blank" class="clink"><div class="clico"><i class="fab fa-linkedin-in"></i></div><div><span class="cllbl">LinkedIn</span><div class="clval">in/thanhbinhdata</div></div></a>
-    <div class="clink" style="cursor:default"><div class="clico"><i class="fa fa-phone"></i></div><div><span class="cllbl">Phone</span><div class="clval">0768 778 942</div></div></div>
-    <div class="clink" style="cursor:default"><div class="clico"><i class="fa fa-map-marker-alt"></i></div><div><span class="cllbl">Location</span><div class="clval">Ho Chi Minh City, VN</div></div></div>
   </div>
 </div></section>
 
 <section id="roadmap" style="padding:6rem 0;background:var(--bg2)"><div class="wrap">
-  <div class="stag rv">07 — Career Roadmap</div>
-  <h2 class="stitle rv">Data Engineer<br>Growth Path</h2>
-  <p class="ssub rv" style="margin-bottom:3.5rem">From fundamentals to senior-level infrastructure — tracking where I am now and where I am heading.</p>
+  <div class="stag rv">06 — Academic &amp; Research Roadmap</div>
+  <h2 class="stitle rv">Research &amp; Systems<br>Trajectory</h2>
+  <p class="ssub rv" style="margin-bottom:3.5rem">From core algorithms and terabyte-scale Lakehouse engineering toward graduate research (MPhil → PhD) and university teaching in Big Data &amp; Geospatial Data Systems.</p>
   <div class="rdm rv">
 
     <div class="rdm-phase">
       <div class="rdm-left"><div class="rdm-dot" style="background:var(--c1);box-shadow:0 0 0 4px rgba(0,240,208,.15)"></div><div class="rdm-line"></div></div>
       <div class="rdm-content">
         <div class="rdm-meta"><span class="rdm-period">2023 — 2024</span><span class="rdm-badge" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">✓ Completed</span></div>
-        <div class="rdm-title">Foundation Layer</div>
-        <p class="rdm-desc">Core CS fundamentals and first engineering projects. Built algorithmic thinking through Gomoku AI (minimax + alpha-beta), Bellman-Ford TSP, and Tower of Hanoi. First exposure to SQL, data structures, and MIPS-level CNN inference at HCMUT.</p>
-        <div class="rdm-skills"><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">Python</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">C++</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">SQL</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">Algorithms</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">Data Structures</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">MIPS Assembly</span></div>
+        <div class="rdm-title">CS, C++ &amp; Mathematical Foundations</div>
+        <p class="rdm-desc">Built strong foundations in algorithms, memory hierarchy, mathematical modelling, and MIPS-level architecture in HCMUT's English-taught Honours cohort. Served as Outstanding Teaching Assistant (2024) and SSEAYP 2024 Youth Delegate Volunteer.</p>
+        <div class="rdm-skills"><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">C/C++</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">Python</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">Data Structures</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">Mathematical Modelling</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">SQL</span></div>
       </div>
     </div>
 
@@ -354,9 +413,9 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9998;o
       <div class="rdm-left"><div class="rdm-dot" style="background:var(--c1);box-shadow:0 0 0 4px rgba(0,240,208,.15)"></div><div class="rdm-line"></div></div>
       <div class="rdm-content">
         <div class="rdm-meta"><span class="rdm-period">2024 — 2025</span><span class="rdm-badge" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">✓ Completed</span></div>
-        <div class="rdm-title">ML &amp; AI Engineering</div>
-        <p class="rdm-desc">Deep learning research and production ML systems. Built DeepFake Detection (MTCNN + CNN + LSTM, 90–92% precision on 10,000+ videos) and Hybrid Recommender System with Real-Time Bidding auction layer. Started Lab research on micro-Doppler radar signal processing.</p>
-        <div class="rdm-skills"><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">PyTorch</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">CNN / LSTM</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">MTCNN</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">PySpark</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">ALS</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">Sklearn</span></div>
+        <div class="rdm-title">Manifold Modelling &amp; Streaming Testbeds</div>
+        <p class="rdm-desc">Joined HCMUT Faculty of CSE as an Undergraduate Research Assistant. Engineered hardware-in-the-loop Edge-to-Lakehouse streaming testbeds (Kafka, Spark/Flink, Trino, Delta Lake) and earned Top 10 Finalist honours at both VNPT AI Challenge 2025 and BK Innovation 2025.</p>
+        <div class="rdm-skills"><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">Riemannian Splines</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">Kafka / Flink</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">Trino / Delta Lake</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.06)">PyTorch</span></div>
       </div>
     </div>
 
@@ -364,86 +423,96 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9998;o
       <div class="rdm-left"><div class="rdm-dot" style="background:var(--bg2);border:2px solid var(--c1);position:relative"><span style="position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--c1);opacity:.4;animation:ripple 1.6s ease-out infinite"></span><span style="position:absolute;inset:-12px;border-radius:50%;border:2px solid var(--c1);opacity:.2;animation:ripple 1.6s ease-out .4s infinite"></span></div><div class="rdm-line"></div></div>
       <div class="rdm-content" style="border-color:rgba(0,240,208,.25);background:rgba(0,240,208,.03)">
         <div class="rdm-meta"><span class="rdm-period">2025 — 2026</span><span class="rdm-badge" style="color:#ff8c42;border-color:rgba(255,140,66,.35);background:rgba(255,140,66,.1)">⚡ Current</span></div>
-        <div class="rdm-title" style="color:var(--c1)">Data Engineering Core</div>
-        <p class="rdm-desc">Building production-grade data infrastructure. VNTT internship shipped MIND metadata-driven ingestion (−40% config time). IoT Streaming Platform on Kubernetes with Kafka + Spark + Flink + Delta Lake. Spatial data pipelines at PostGIS + Sedona scale.</p>
+        <div class="rdm-title" style="color:var(--c1)">Spatial Indexing Research &amp; Terabyte-Scale Lakehouse</div>
+        <p class="rdm-desc">Publishing peer-reviewed research and building high-throughput spatial/lakehouse engines across academia and industry.</p>
         <div style="margin:.9rem 0;display:flex;flex-direction:column;gap:.45rem">
-          <div style="display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--txt2)"><i class="fa fa-check-circle" style="color:var(--c1);font-size:.75rem"></i>Kafka KRaft streaming + IoT edge with EdgeX Foundry</div>
-          <div style="display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--txt2)"><i class="fa fa-check-circle" style="color:var(--c1);font-size:.75rem"></i>Lakehouse: MinIO + Delta Lake + Iceberg + Trino federation</div>
-          <div style="display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--txt2)"><i class="fa fa-check-circle" style="color:var(--c1);font-size:.75rem"></i>Airflow DAG auto-generation from metadata config</div>
-          <div style="display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--txt2)"><i class="fa fa-check-circle" style="color:var(--c1);font-size:.75rem"></i>Spatial pipelines: PostGIS + Apache Sedona</div>
-          <div style="display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--txt)"><i class="fa fa-circle-notch fa-spin" style="color:#ff8c42;font-size:.75rem"></i>K8s production cluster for full data platform</div>
-          <div style="display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--txt)"><i class="fa fa-circle-notch fa-spin" style="color:#ff8c42;font-size:.75rem"></i>Data Quality contracts with Great Expectations at scale</div>
+          <div style="display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--txt2)"><i class="fa fa-check-circle" style="color:var(--c1);font-size:.75rem"></i>Published co-first-author oral paper in Springer LNCS/LNAI Vol. 17147 (MIWAI 2026)</div>
+          <div style="display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--txt2)"><i class="fa fa-check-circle" style="color:var(--c1);font-size:.75rem"></i>Built SFC-STREAM in C++/OpenMP/AVX2 (6.08 Mpts/s across 601.2M KITTI LiDAR points)</div>
+          <div style="display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--txt2)"><i class="fa fa-check-circle" style="color:var(--c1);font-size:.75rem"></i>Data Engineer @ Ampere Computing (&gt;1 TB Databricks/Delta Lake) &amp; Spatial ETL @ VNTT (PostGIS/Sedona)</div>
+          <div style="display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--txt)"><i class="fa fa-circle-notch fa-spin" style="color:#ff8c42;font-size:.75rem"></i>Developing 3D-TAG + SC-RaBitQ pilot (14.2 GB → 5.1 GB DRAM, 81.2 QPS on 1.50M 3DGS splats)</div>
         </div>
-        <div class="rdm-skills"><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">Kafka</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">PySpark</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">Flink</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">Airflow</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">MinIO</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">Delta Lake</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">Kubernetes</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">EdgeX</span></div>
+        <div class="rdm-skills"><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">C++ / OpenMP / AVX2</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">3D Hilbert SFC</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">Filtered ANNS</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">Databricks / Delta Lake</span><span class="rsk" style="color:var(--c1);border-color:rgba(0,240,208,.3);background:rgba(0,240,208,.08)">PostGIS / Sedona</span></div>
       </div>
     </div>
 
     <div class="rdm-phase">
       <div class="rdm-left"><div class="rdm-dot" style="background:var(--surf);border:2px solid var(--brd)"></div><div class="rdm-line" style="background:var(--brd)"></div></div>
-      <div class="rdm-content" style="opacity:.65">
-        <div class="rdm-meta"><span class="rdm-period">2026 — 2027</span><span class="rdm-badge" style="color:var(--txt);border-color:var(--brd)">→ Next</span></div>
-        <div class="rdm-title">Senior Data Engineer</div>
-        <p class="rdm-desc">Graduate from HCMUT (2027). Land a full-time Data Engineer role. Master advanced streaming patterns — Flink stateful processing, CDC with Debezium, real-time ML feature stores, and cost-optimised cloud-native architecture.</p>
-        <div class="rdm-skills"><span class="rsk" style="color:var(--txt);border-color:var(--brd)">CDC / Debezium</span><span class="rsk" style="color:var(--txt);border-color:var(--brd)">Feature Store</span><span class="rsk" style="color:var(--txt);border-color:var(--brd)">dbt</span><span class="rsk" style="color:var(--txt);border-color:var(--brd)">Flink SQL</span><span class="rsk" style="color:var(--txt);border-color:var(--brd)">OpenTelemetry</span><span class="rsk" style="color:var(--txt);border-color:var(--brd)">Ray</span></div>
+      <div class="rdm-content" style="opacity:.82">
+        <div class="rdm-meta"><span class="rdm-period">2027 — 2028</span><span class="rdm-badge" style="color:var(--c2);border-color:rgba(41,121,255,.35)">→ Next · MPhil</span></div>
+        <div class="rdm-title">Master of Philosophy (MPhil) in Spatial &amp; Data Systems</div>
+        <p class="rdm-desc">Graduate B.Eng. (Honours) from HCMUT (Jun 2027) and undertake graduate research in certified spatial-semantic indexing, range-filtered ANNS, and multi-modal 3D spatial data lakes—targeting flagship venues (SIGMOD, PVLDB, ICDE, IJGIS).</p>
+        <div class="rdm-skills"><span class="rsk" style="color:var(--txt2);border-color:var(--brd)">Spatial-Semantic Indexing</span><span class="rsk" style="color:var(--txt2);border-color:var(--brd)">Range-Filtered ANNS</span><span class="rsk" style="color:var(--txt2);border-color:var(--brd)">1-Bit Quantization</span><span class="rsk" style="color:var(--txt2);border-color:var(--brd)">Multi-Modal Data Lakes</span></div>
       </div>
     </div>
 
     <div class="rdm-phase" style="padding-bottom:0">
       <div class="rdm-left"><div class="rdm-dot" style="background:var(--surf);border:2px solid var(--brd)"></div></div>
-      <div class="rdm-content" style="opacity:.45">
-        <div class="rdm-meta"><span class="rdm-period">2027+</span><span class="rdm-badge" style="color:var(--txt);border-color:var(--brd)">→ Goal</span></div>
-        <div class="rdm-title">Data Platform Lead</div>
-        <p class="rdm-desc">Lead data infrastructure at scale — designing multi-tenant lakehouses, real-time ML pipelines, and cost-efficient cloud-native platforms. Mentor junior engineers and contribute to open-source data tooling.</p>
-        <div class="rdm-skills"><span class="rsk" style="color:var(--txt);border-color:var(--brd)">Platform Design</span><span class="rsk" style="color:var(--txt);border-color:var(--brd)">Team Lead</span><span class="rsk" style="color:var(--txt);border-color:var(--brd)">Cost Optimisation</span><span class="rsk" style="color:var(--txt);border-color:var(--brd)">Open Source</span><span class="rsk" style="color:var(--txt);border-color:var(--brd)">Architecture</span></div>
+      <div class="rdm-content" style="opacity:.68">
+        <div class="rdm-meta"><span class="rdm-period">2029+</span><span class="rdm-badge" style="color:var(--txt);border-color:var(--brd)">→ Long-Term Goal</span></div>
+        <div class="rdm-title">PhD &amp; Academic Career in Big Data &amp; Geospatial Systems</div>
+        <p class="rdm-desc">Continue into a PhD and pursue a university research and lecturing career in Big Data and Geospatial Data Systems—building open-source, theoretically certified spatial data engines and mentoring the next generation of systems engineers.</p>
+        <div class="rdm-skills"><span class="rsk" style="color:var(--txt);border-color:var(--brd)">PhD Research</span><span class="rsk" style="color:var(--txt);border-color:var(--brd)">University Teaching</span><span class="rsk" style="color:var(--txt);border-color:var(--brd)">Geospatial Big Data</span><span class="rsk" style="color:var(--txt);border-color:var(--brd)">Open-Source Systems</span></div>
       </div>
     </div>
 
   </div>
 </div></section>
-<footer><div class="ftc">Lê Thanh Bình © 2026 · Built with precision</div><div class="fts"><a href="https://github.com/Mouse2204" target="_blank" class="fta"><i class="fab fa-github"></i></a><a href="https://www.linkedin.com/in/thanhbinhdata" target="_blank" class="fta"><i class="fab fa-linkedin-in"></i></a><a href="/cdn-cgi/l/email-protection#94f8f1e0f6a6a6a4a0d4f3f9f5fdf8baf7fbf9" class="fta"><i class="fa fa-envelope"></i></a><a href="https://www.facebook.com/lethanh.binh.3576224" target="_blank" class="fta"><i class="fab fa-facebook-f"></i></a></div></footer>
+
+<section id="contact-s"><div class="wrap">
+  <div class="stag rv">07 — Contact</div><h2 class="stitle rv">Get In Touch</h2>
+  <div class="rv" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:1rem">
+    <a href="mailto:letb2204@gmail.com" class="clink"><div class="clico"><i class="fa fa-envelope"></i></div><div><span class="cllbl">Primary Email</span><div class="clval">letb2204@gmail.com</div></div></a>
+    <a href="mailto:binh.lethanhh@hcmut.edu.vn" class="clink"><div class="clico"><i class="fa fa-university"></i></div><div><span class="cllbl">Academic Email</span><div class="clval">binh.lethanhh@hcmut.edu.vn</div></div></a>
+    <a href="https://github.com/Mouse2204" target="_blank" class="clink"><div class="clico"><i class="fab fa-github"></i></div><div><span class="cllbl">GitHub</span><div class="clval">github.com/Mouse2204</div></div></a>
+    <a href="https://www.linkedin.com/in/l%C3%AA-thanh-b%C3%ACnh-863431359/" target="_blank" class="clink"><div class="clico"><i class="fab fa-linkedin-in"></i></div><div><span class="cllbl">LinkedIn</span><div class="clval">Le Thanh Binh</div></div></a>
+    <div class="clink" style="cursor:default"><div class="clico"><i class="fa fa-phone"></i></div><div><span class="cllbl">Phone</span><div class="clval">+84 768 778 942</div></div></div>
+  </div>
+</div></section>
+
+<footer><div class="ftc">Le Thanh Binh © 2026 · Spatial Data Systems &amp; Lakehouse Engineering</div><div class="fts"><a href="https://github.com/Mouse2204" target="_blank" class="fta"><i class="fab fa-github"></i></a><a href="https://www.linkedin.com/in/l%C3%AA-thanh-b%C3%ACnh-863431359/" target="_blank" class="fta"><i class="fab fa-linkedin-in"></i></a><a href="mailto:letb2204@gmail.com" class="fta"><i class="fa fa-envelope"></i></a></div></footer>
 </div>
 
 <!-- PAGE STACK -->
 <div class="page" id="page-stack">
-<div class="sub-hero"><div class="sub-inner"><div class="sub-tag">02 — Full Tech Stack</div><h1 class="sub-title">Data Engineering<br><mark>Infrastructure</mark></h1><p class="sub-desc">End-to-end stack spanning streaming ingestion, distributed processing, lakehouse storage, spatial analytics, IoT edge, and cloud-native orchestration — all production-grade open source.</p><div class="sub-stats"><div><div class="sst-n">30+</div><div class="sst-l">Technologies</div></div><div><div class="sst-n">6</div><div class="sst-l">Domains</div></div><div><div class="sst-n">2yr</div><div class="sst-l">Active Use</div></div><div><div class="sst-n">100%</div><div class="sst-l">Open Source</div></div></div></div></div>
-<div class="domain"><div class="domain-inner"><div class="domain-grid rv"><div><div class="domain-ico"><i class="fa fa-code"></i></div><div class="domain-num">Domain 01</div><div class="domain-name">Languages &amp; Libraries</div><p class="domain-blurb">Core languages for building data pipelines, ML models, and system tooling. Python is primary for all data work — ingestion scripts to Spark jobs and ML training loops. C++ for low-level embedded/IoT components.</p><p class="domain-blurb">NumPy and Pandas handle batch data manipulation; Sklearn provides classical ML algorithms for feature engineering and classification tasks.</p></div><div class="tech-grid"><div class="tcard"><div class="tcard-name">Python</div><p class="tcard-desc">Primary language for all data engineering, ML, and automation. Used in every project.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="95"></div></div><span class="prof-label">95%</span></div><span class="tcard-badge">Primary</span></div><div class="tcard"><div class="tcard-name">C++</div><p class="tcard-desc">Low-level embedded programming, STM32 microcontrollers, and IoT hardware interfaces.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="65"></div></div><span class="prof-label">65%</span></div></div><div class="tcard"><div class="tcard-name">SQL</div><p class="tcard-desc">Complex analytical queries across MySQL, PostgreSQL, Trino, and DuckDB environments.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="88"></div></div><span class="prof-label">88%</span></div></div><div class="tcard"><div class="tcard-name">Pandas</div><p class="tcard-desc">Data wrangling, EDA, and feature engineering for ML pipelines and recommender systems.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="90"></div></div><span class="prof-label">90%</span></div></div><div class="tcard"><div class="tcard-name">NumPy</div><p class="tcard-desc">Numerical computing for signal processing (micro-Doppler) and tensor operations.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="82"></div></div><span class="prof-label">82%</span></div></div><div class="tcard"><div class="tcard-name">Sklearn</div><p class="tcard-desc">Classical ML: classification, regression, clustering. Used in DeepFake Detection pipeline.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="78"></div></div><span class="prof-label">78%</span></div></div></div></div></div></div>
-<div class="domain"><div class="domain-inner"><div class="domain-grid rv"><div><div class="domain-ico"><i class="fa fa-stream"></i></div><div class="domain-num">Domain 02</div><div class="domain-name">Streaming &amp; Processing</div><p class="domain-blurb">Apache Kafka (KRaft mode) handles durable event streaming from IoT sensors and applications. PySpark and Apache Flink process streams in micro-batch and true-streaming modes. Airflow orchestrates batch DAGs with auto-generated pipelines — reducing manual scheduling by 40%.</p></div><div class="tech-grid"><div class="tcard"><div class="tcard-name">Apache Kafka</div><p class="tcard-desc">Distributed event streaming backbone. KRaft mode, custom partitioning, exactly-once semantics.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="85"></div></div><span class="prof-label">85%</span></div><span class="tcard-badge">Core</span></div><div class="tcard"><div class="tcard-name">PySpark</div><p class="tcard-desc">Large-scale batch and micro-batch processing. Used in Hybrid Recommender and IoT Platform.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="82"></div></div><span class="prof-label">82%</span></div><span class="tcard-badge">Core</span></div><div class="tcard"><div class="tcard-name">Apache Flink</div><p class="tcard-desc">Stateful true-streaming with event-time processing and watermarks for IoT data.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="68"></div></div><span class="prof-label">68%</span></div></div><div class="tcard"><div class="tcard-name">Apache Airflow</div><p class="tcard-desc">DAG orchestration with auto-generation from metadata framework. Idempotent scheduling.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="78"></div></div><span class="prof-label">78%</span></div></div></div></div></div></div>
-<div class="domain"><div class="domain-inner"><div class="domain-grid rv"><div><div class="domain-ico"><i class="fa fa-database"></i></div><div class="domain-num">Domain 03</div><div class="domain-name">Storage &amp; Query</div><p class="domain-blurb">Lakehouse architecture centred on MinIO (S3-compatible). Delta Lake provides ACID transactions and schema evolution. Apache Iceberg adds hidden partitioning and time-travel. Trino federates queries across all layers. MongoDB for semi-structured documents; MySQL for transactional workloads.</p></div><div class="tech-grid"><div class="tcard"><div class="tcard-name">MinIO</div><p class="tcard-desc">S3-compatible object storage. Stores Bronze/Silver/Gold layers as Parquet + Delta tables.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="88"></div></div><span class="prof-label">88%</span></div><span class="tcard-badge">Core</span></div><div class="tcard"><div class="tcard-name">Delta Lake</div><p class="tcard-desc">ACID transactions, schema enforcement, time-travel. Output format for MIND framework.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="84"></div></div><span class="prof-label">84%</span></div><span class="tcard-badge">Core</span></div><div class="tcard"><div class="tcard-name">Apache Iceberg</div><p class="tcard-desc">Hidden partitioning, snapshot isolation, row-level deletes for large analytical tables.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="62"></div></div><span class="prof-label">62%</span></div></div><div class="tcard"><div class="tcard-name">Trino</div><p class="tcard-desc">Federated SQL engine: queries MinIO, Delta Lake, MySQL, MongoDB in a single query.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="74"></div></div><span class="prof-label">74%</span></div></div><div class="tcard"><div class="tcard-name">MongoDB</div><p class="tcard-desc">Document store for semi-structured IoT metadata and configuration objects.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="70"></div></div><span class="prof-label">70%</span></div></div><div class="tcard"><div class="tcard-name">MySQL</div><p class="tcard-desc">Relational transactional store for structured application data and job metadata.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="76"></div></div><span class="prof-label">76%</span></div></div></div></div></div></div>
-<div class="domain"><div class="domain-inner"><div class="domain-grid rv"><div><div class="domain-ico"><i class="fa fa-cloud"></i></div><div class="domain-num">Domain 04</div><div class="domain-name">Cloud &amp; DevOps</div><p class="domain-blurb">Everything runs containerised. Docker packages all pipeline components. Docker Compose orchestrates local dev environments. Kubernetes manages production deployments with auto-scaling and rolling updates for the IoT Streaming Platform.</p></div><div class="tech-grid"><div class="tcard"><div class="tcard-name">Docker</div><p class="tcard-desc">All services containerised. Multi-stage Dockerfiles minimise image sizes.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="90"></div></div><span class="prof-label">90%</span></div><span class="tcard-badge">Core</span></div><div class="tcard"><div class="tcard-name">Kubernetes</div><p class="tcard-desc">Production orchestration for IoT Platform. Manages Kafka, Spark, Flink, MinIO with Helm.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="75"></div></div><span class="prof-label">75%</span></div></div><div class="tcard"><div class="tcard-name">Docker Compose</div><p class="tcard-desc">Multi-container local dev environments with service dependencies and networking.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="88"></div></div><span class="prof-label">88%</span></div></div><div class="tcard"><div class="tcard-name">K8s Native</div><p class="tcard-desc">ConfigMaps, Secrets, PersistentVolumes, StatefulSets for stateful data services.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="68"></div></div><span class="prof-label">68%</span></div></div></div></div></div></div>
-<div class="domain"><div class="domain-inner"><div class="domain-grid rv"><div><div class="domain-ico"><i class="fa fa-microchip"></i></div><div class="domain-num">Domain 05</div><div class="domain-name">IoT &amp; Edge Computing</div><p class="domain-blurb">EdgeX Foundry abstracts hardware protocols into a unified data model before forwarding to Kafka. Physical devices: Raspberry Pi 4 and DHT22/DHT11 sensors at HCMUT Lab. MQTT for lightweight sensor telemetry; gRPC for high-bandwidth monitoring channels.</p></div><div class="tech-grid"><div class="tcard"><div class="tcard-name">EdgeX Foundry</div><p class="tcard-desc">Edge framework abstracting MQTT, HTTP, BACnet device protocols into unified events.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="72"></div></div><span class="prof-label">72%</span></div><span class="tcard-badge">Core</span></div><div class="tcard"><div class="tcard-name">Raspberry Pi 4</div><p class="tcard-desc">Edge compute node running EdgeX microservices and local signal preprocessing.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="78"></div></div><span class="prof-label">78%</span></div></div><div class="tcard"><div class="tcard-name">DHT22 / DHT11</div><p class="tcard-desc">Temperature and humidity sensors producing live data for the IoT Platform.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="82"></div></div><span class="prof-label">82%</span></div></div><div class="tcard"><div class="tcard-name">MQTT</div><p class="tcard-desc">Lightweight pub/sub protocol for sensor telemetry integrated with EdgeX and Kafka.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="75"></div></div><span class="prof-label">75%</span></div></div><div class="tcard"><div class="tcard-name">gRPC</div><p class="tcard-desc">High-performance RPC for monitoring services and inter-component communication.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="65"></div></div><span class="prof-label">65%</span></div></div></div></div></div></div>
-<div class="domain"><div class="domain-inner"><div class="domain-grid rv"><div><div class="domain-ico"><i class="fa fa-map-marked-alt"></i></div><div class="domain-num">Domain 06</div><div class="domain-name">Spatial &amp; Data Quality</div><p class="domain-blurb">PostGIS for geospatial SQL pipelines at VNTT. Apache Sedona for distributed spatial analytics on Spark. Great Expectations enforces data quality at every pipeline stage — automated profiling, expectation suites, alerting on schema drift and statistical anomalies.</p></div><div class="tech-grid"><div class="tcard"><div class="tcard-name">PostGIS</div><p class="tcard-desc">Spatial SQL: geometry operations, 3D coordinate transforms, and spatial indexing.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="74"></div></div><span class="prof-label">74%</span></div></div><div class="tcard"><div class="tcard-name">Apache Sedona</div><p class="tcard-desc">Distributed spatial analytics on Spark. GeoJSON ingestion and H3 hexagonal indexing.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="62"></div></div><span class="prof-label">62%</span></div></div><div class="tcard"><div class="tcard-name">Great Expectations</div><p class="tcard-desc">Data quality framework. Expectation suites with automated profiling and Airflow checkpoints.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="70"></div></div><span class="prof-label">70%</span></div></div></div></div></div></div>
-<footer><div class="ftc">Lê Thanh Bình © 2026 · <a href="javascript:void(0)" onclick="goPage('home')">Back to Portfolio</a></div><div class="fts"><a href="https://github.com/Mouse2204" target="_blank" class="fta"><i class="fab fa-github"></i></a><a href="https://www.linkedin.com/in/thanhbinhdata" target="_blank" class="fta"><i class="fab fa-linkedin-in"></i></a><a href="/cdn-cgi/l/email-protection#cda1a8b9affffffdf98daaa0aca4a1e3aea2a0" class="fta"><i class="fa fa-envelope"></i></a></div></footer>
+<div class="sub-hero"><div class="sub-inner"><div class="sub-tag">Full Tech Stack</div><h1 class="sub-title">Spatial &amp; Data Systems<br><mark>Infrastructure</mark></h1><p class="sub-desc">From low-level C++/OpenMP/AVX2 spatial indexes and NumPy C-API columnar stores to terabyte-scale Databricks/Delta Lakehouses and distributed geospatial pipelines.</p><div class="sub-stats"><div><div class="sst-n">30+</div><div class="sst-l">Technologies</div></div><div><div class="sst-n">6</div><div class="sst-l">Domains</div></div><div><div class="sst-n">6.08M</div><div class="sst-l">Pts/s C++ Stream</div></div><div><div class="sst-n">&gt;1 TB</div><div class="sst-l">Lakehouse Scale</div></div></div></div></div>
+<div class="domain"><div class="domain-inner"><div class="domain-grid rv"><div><div class="domain-ico"><i class="fa fa-code"></i></div><div class="domain-num">Domain 01</div><div class="domain-name">Systems &amp; Core Languages</div><p class="domain-blurb">C/C++ (OpenMP, AVX2 SIMD, cache-resident contiguous arrays, LSD radix sort, 64-bit POPCNT) powers high-throughput 3D spatial indexing. Python (NumPy C-API, vectorised zero-copy .fast.npz layouts, PyTorch) drives rapid prototyping, mathematical optimisation, and Lakehouse orchestration.</p></div><div class="tech-grid"><div class="tcard"><div class="tcard-name">C / C++ (OpenMP, AVX2)</div><p class="tcard-desc">Parallel 3D Hilbert FSM, contiguous sliding-window stores, SIMD POPCNT distance kernels.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="88"></div></div><span class="prof-label">88%</span></div><span class="tcard-badge">Core</span></div><div class="tcard"><div class="tcard-name">Python &amp; NumPy C-API</div><p class="tcard-desc">Zero-copy columnar layouts (.fast.npz), vectorised numerical computing, and data pipelines.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="95"></div></div><span class="prof-label">95%</span></div><span class="tcard-badge">Primary</span></div><div class="tcard"><div class="tcard-name">SQL</div><p class="tcard-desc">Analytical &amp; spatial queries across PostGIS, Trino, Databricks SQL, and PostgreSQL.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="90"></div></div><span class="prof-label">90%</span></div></div><div class="tcard"><div class="tcard-name">SciPy / L-BFGS-B</div><p class="tcard-desc">Constrained Riemannian spline optimisation, active-set 3D QP solvers, Monte Carlo suites.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="85"></div></div><span class="prof-label">85%</span></div></div><div class="tcard"><div class="tcard-name">PyTorch &amp; CLIP</div><p class="tcard-desc">512-D / 768-D vision-language feature extraction and deep learning baselines.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="82"></div></div><span class="prof-label">82%</span></div></div><div class="tcard"><div class="tcard-name">Bash &amp; Linux</div><p class="tcard-desc">Automated benchmark harnesses, profiling, and reproducible experiment orchestration.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="84"></div></div><span class="prof-label">84%</span></div></div></div></div></div></div>
+<div class="domain"><div class="domain-inner"><div class="domain-grid rv"><div><div class="domain-ico"><i class="fa fa-cubes"></i></div><div class="domain-num">Domain 02</div><div class="domain-name">Spatial &amp; Vector Indexing</div><p class="domain-blurb">Custom single-node and distributed spatial engines: 16-order 3D Hilbert space-filling curves, Morton support-margin BVHs, dynamic prefix trees, Sticky LPT with hysteresis, 3-layer portal graphs (3D-TAG), and per-cell 1-bit residual quantization (SC-RaBitQ), alongside PostGIS and Apache Sedona.</p></div><div class="tech-grid"><div class="tcard"><div class="tcard-name">3D Hilbert &amp; Morton SFC</div><p class="tcard-desc">Two-level fused 12-state FSM (52.08 Mpts/s) and support-margin BVH spatial pruning.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="92"></div></div><span class="prof-label">92%</span></div><span class="tcard-badge">Research</span></div><div class="tcard"><div class="tcard-name">Filtered ANNS &amp; RaBitQ</div><p class="tcard-desc">3-layer portal graphs (3D-TAG) and cell-centered 1-bit residual quantization with 0-bit bounds.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="90"></div></div><span class="prof-label">90%</span></div><span class="tcard-badge">Research</span></div><div class="tcard"><div class="tcard-name">PostGIS</div><p class="tcard-desc">Geospatial SQL, GiST/BRIN indexing, and urban infrastructure ETL at VNTT.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="84"></div></div><span class="prof-label">84%</span></div></div><div class="tcard"><div class="tcard-name">Apache Sedona</div><p class="tcard-desc">Distributed spatial joins, spatial partitioning, and large-scale vector analytics on Spark.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="78"></div></div><span class="prof-label">78%</span></div></div></div></div></div></div>
+<div class="domain"><div class="domain-inner"><div class="domain-grid rv"><div><div class="domain-ico"><i class="fa fa-database"></i></div><div class="domain-num">Domain 03</div><div class="domain-name">Lakehouse Storage &amp; Query</div><p class="domain-blurb">Production Lakehouse architecture at Ampere Computing (&gt;1 TB chip telemetry) and VNTT: Databricks, Delta Lake, Apache Iceberg, S3/MinIO, and federated Trino SQL engines with automated data quality verification.</p></div><div class="tech-grid"><div class="tcard"><div class="tcard-name">Databricks &amp; Delta Lake</div><p class="tcard-desc">Terabyte-scale ACID tables, dimensional layouts, and idempotent MERGE pipelines.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="90"></div></div><span class="prof-label">90%</span></div><span class="tcard-badge">Core</span></div><div class="tcard"><div class="tcard-name">MinIO / S3</div><p class="tcard-desc">Object storage backing Bronze/Silver/Gold Parquet and Delta layers.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="88"></div></div><span class="prof-label">88%</span></div></div><div class="tcard"><div class="tcard-name">Trino</div><p class="tcard-desc">Federated distributed SQL across Delta Lake, PostgreSQL, and MongoDB.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="78"></div></div><span class="prof-label">78%</span></div></div><div class="tcard"><div class="tcard-name">Apache Iceberg</div><p class="tcard-desc">Hidden partitioning and snapshot isolation for analytical tables.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="70"></div></div><span class="prof-label">70%</span></div></div></div></div></div></div>
+<div class="domain"><div class="domain-inner"><div class="domain-grid rv"><div><div class="domain-ico"><i class="fa fa-stream"></i></div><div class="domain-num">Domain 04</div><div class="domain-name">Streaming, Orchestration &amp; Quality</div><p class="domain-blurb">Apache Kafka (KRaft), Apache Spark, and Apache Flink power real-time sensor and telemetry ingestion; Apache Airflow and custom verification frameworks enforce schema conformance and zero-duplicate guarantees.</p></div><div class="tech-grid"><div class="tcard"><div class="tcard-name">Apache Kafka</div><p class="tcard-desc">KRaft event streaming backbone for edge-to-lakehouse pipelines.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="85"></div></div><span class="prof-label">85%</span></div><span class="tcard-badge">Core</span></div><div class="tcard"><div class="tcard-name">Apache Spark &amp; Flink</div><p class="tcard-desc">Distributed batch, micro-batch, and stateful event-time stream processing.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="82"></div></div><span class="prof-label">82%</span></div></div><div class="tcard"><div class="tcard-name">Apache Airflow</div><p class="tcard-desc">Metadata-driven DAG auto-generation and idempotent pipeline scheduling.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="80"></div></div><span class="prof-label">80%</span></div></div><div class="tcard"><div class="tcard-name">Docker &amp; Kubernetes</div><p class="tcard-desc">Containerised reproducible benchmarks, Helm charts, and StatefulSets.</p><div class="prof-wrap"><div class="prof-bar"><div class="prof-fill" data-w="85"></div></div><span class="prof-label">85%</span></div></div></div></div></div></div>
+<footer><div class="ftc">Le Thanh Binh © 2026 · <a href="javascript:void(0)" onclick="goPage('home')">Back to Portfolio</a></div><div class="fts"><a href="https://github.com/Mouse2204" target="_blank" class="fta"><i class="fab fa-github"></i></a><a href="https://www.linkedin.com/in/l%C3%AA-thanh-b%C3%ACnh-863431359/" target="_blank" class="fta"><i class="fab fa-linkedin-in"></i></a><a href="mailto:letb2204@gmail.com" class="fta"><i class="fa fa-envelope"></i></a></div></footer>
 </div>
 
 <!-- PAGE PROJECTS -->
 <div class="page" id="page-projects">
-<div class="sub-hero proj"><div class="sub-inner"><div class="sub-tag proj">03 — GitHub Projects</div><h1 class="sub-title proj">20 Open Source<br><mark>Repositories</mark></h1><p class="sub-desc">From IoT streaming platforms and DeepFake detection to metadata ingestion frameworks and hybrid recommender systems. Every project is open source and production-oriented.</p><div class="sub-stats proj"><div><div class="sst-n">20</div><div class="sst-l">Public Repos</div></div><div><div class="sst-n">4</div><div class="sst-l">Featured</div></div><div><div class="sst-n">90%</div><div class="sst-l">ML Precision</div></div><div><div class="sst-n">40%</div><div class="sst-l">Config Saved</div></div></div><div class="filters"><button class="ftab active" onclick="filterCat('all',this)">All (20)</button><button class="ftab" onclick="filterCat('data',this)"><i class="fa fa-database"></i> Data Eng</button><button class="ftab" onclick="filterCat('iot',this)"><i class="fa fa-microchip"></i> IoT</button><button class="ftab" onclick="filterCat('ml',this)"><i class="fa fa-brain"></i> ML / AI</button><button class="ftab" onclick="filterCat('algo',this)"><i class="fa fa-project-diagram"></i> Algorithms</button></div></div></div>
-<div class="cat-section" data-cat="data"><div class="cat-inner"><div class="cat-head rv"><div class="cat-ico" style="background:rgba(0,240,208,.08);border:1px solid rgba(0,240,208,.2);color:var(--c1)"><i class="fa fa-database"></i></div><div><span class="cat-label">Category</span><span class="cat-title">Data Engineering</span></div></div><div class="pgrid">
-  <div class="pc feat rv"><span class="feat-badge">★ Featured</span><div class="pt"><div class="pico"><i class="fa fa-sitemap"></i></div><a href="https://github.com/Mouse2204/metadata_driven_ingestion" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">Metadata Driven Ingestion (MIND)</div><div class="pmeta"><span class="pdate">Jan 2026</span><span class="prole">Lead</span></div><p class="pdesc">Multi-source metadata ingestion framework. Auto-discovers connectors via decorators, outputs Delta Lake to MinIO, auto-generates Airflow DAGs from a single config.</p><ul class="phigh"><li>Cut manual configuration time by <b style="color:var(--c1)">40%</b> at VNTT</li><li>Modular connectors: MySQL, MongoDB, REST APIs, file sources</li><li>Idempotent Delta Lake MERGE + staggered Airflow scheduling</li></ul><div class="ptags"><span class="ptag hi">MinIO</span><span class="ptag hi">Delta Lake</span><span class="ptag hi">Airflow</span><span class="ptag lg">Python</span><span class="ptag hi">Latest</span></div></div>
-  <div class="pc feat rv"><span class="feat-badge">★ Featured</span><div class="pt"><div class="pico"><i class="fa fa-cloud"></i></div><a href="https://github.com/Mouse2204/Smart_Dev_Cloud_Native" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">Smart Dev — Cloud Native</div><div class="pmeta"><span class="pdate">Feb 2026</span><span class="prole">Lead</span></div><p class="pdesc">Cloud-native infrastructure for smart data systems. K8s-native patterns — StatefulSets for Kafka, PersistentVolumes for MinIO, Helm-based deployment automation.</p><ul class="phigh"><li>K8s patterns: ConfigMaps, Secrets, StatefulSets</li><li>Helm charts for full data platform deployment</li><li>Rolling updates with zero-downtime for stateful services</li></ul><div class="ptags"><span class="ptag hi">Kubernetes</span><span class="ptag hi">Cloud Native</span><span class="ptag hi">Docker</span><span class="ptag hi">Helm</span></div></div>
-  <div class="pc rv"><div class="pt"><div class="pico"><i class="fa fa-map-marked-alt"></i></div><a href="https://github.com/Mouse2204/Spatial-Data-Platform" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">Spatial Data Platform</div><div class="pmeta"><span class="pdate">Jan 2026</span></div><p class="pdesc">Geographic data pipeline using PostGIS + Apache Sedona + MinIO. Optimised for 3D spatial queries and high-performance geographic analysis at scale.</p><ul class="phigh"><li>PostGIS spatial indexing with GIST and BRIN indexes</li><li>Apache Sedona distributed geospatial Spark joins</li><li>GeoJSON → Delta Lake → Trino queryable</li></ul><div class="ptags"><span class="ptag">PostGIS</span><span class="ptag hi">MinIO</span><span class="ptag">Sedona</span><span class="ptag lg">Python</span></div></div>
-  <div class="pc rv"><div class="pt"><div class="pico"><i class="fa fa-shield-alt"></i></div><a href="https://github.com/Mouse2204/GreatExpectation-GE-" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">Great Expectations (GE)</div><div class="pmeta"><span class="pdate">Dec 2025</span></div><p class="pdesc">Data quality validation with expectation suites, automated profiling, and Airflow checkpoint integration. Catches schema drift before reaching downstream consumers.</p><ul class="phigh"><li>Auto-generated expectation suites from data profiling</li><li>Airflow checkpoint hooks for pipeline-level validation</li><li>HTML validation reports with failure drill-down</li></ul><div class="ptags"><span class="ptag hi">Great Expectations</span><span class="ptag">Data Quality</span><span class="ptag lg">Python</span></div></div>
-  <div class="pc rv"><div class="pt"><div class="pico"><i class="fa fa-chart-line"></i></div><a href="https://github.com/Mouse2204/Monitoring-gGPC" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">Monitoring gRPC</div><div class="pmeta"><span class="pdate">Dec 2025</span></div><p class="pdesc">Real-time monitoring on gRPC. Health-check endpoints, metrics collection, telemetry streaming for Kafka brokers and Spark executors.</p><ul class="phigh"><li>gRPC streaming for live metrics collection</li><li>Health-check probes compatible with K8s liveness/readiness</li></ul><div class="ptags"><span class="ptag">gRPC</span><span class="ptag">Monitoring</span><span class="ptag lg">Python</span></div></div>
-  <div class="pc rv"><div class="pt"><div class="pico"><i class="fa fa-project-diagram"></i></div><a href="https://github.com/Mouse2204/MapReduce" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">MapReduce Implementation</div><div class="pmeta"><span class="pdate">Sep 2025</span></div><p class="pdesc">Custom MapReduce framework from scratch in Python. Full shuffle-sort-reduce cycle with configurable mappers/reducers, benchmarked against PySpark.</p><ul class="phigh"><li>Custom partitioner and combiner implementations</li><li>Multi-threaded worker pool for parallel map phase</li></ul><div class="ptags"><span class="ptag hi">MapReduce</span><span class="ptag hi">Big Data</span><span class="ptag lg">Python</span></div></div>
+<div class="sub-hero proj"><div class="sub-inner"><div class="sub-tag proj">Research &amp; Open Source</div><h1 class="sub-title proj">Research &amp; Systems<br><mark>Artifacts</mark></h1><p class="sub-desc">Spatial-semantic indexing engines, C++/AVX2 3D point-cloud streaming, peer-reviewed radar signal modelling, and production-grade Lakehouse platforms.</p><div class="sub-stats proj"><div><div class="sst-n">23+</div><div class="sst-l">Repositories</div></div><div><div class="sst-n">1</div><div class="sst-l">Springer Oral Paper</div></div><div><div class="sst-n">6.08M</div><div class="sst-l">Pts/s 3D Stream</div></div><div><div class="sst-n">81.2</div><div class="sst-l">QPS 3DGS Pilot</div></div></div><div class="filters"><button class="ftab active" onclick="filterCat('all',this)">All</button><button class="ftab" onclick="filterCat('res',this)"><i class="fa fa-flask"></i> Spatial &amp; Research</button><button class="ftab" onclick="filterCat('data',this)"><i class="fa fa-database"></i> Data Systems</button><button class="ftab" onclick="filterCat('iot',this)"><i class="fa fa-microchip"></i> Edge &amp; Streaming</button><button class="ftab" onclick="filterCat('ml',this)"><i class="fa fa-brain"></i> ML &amp; Algorithms</button></div></div></div>
+
+<div class="cat-section" data-cat="res"><div class="cat-inner"><div class="cat-head rv"><div class="cat-ico" style="background:rgba(0,240,208,.08);border:1px solid rgba(0,240,208,.2);color:var(--c1)"><i class="fa fa-flask"></i></div><div><span class="cat-label">Core Focus</span><span class="cat-title">Spatial Indexing &amp; Published Research</span></div></div><div class="pgrid">
+  <div class="pc feat rv"><span class="feat-badge">★ MPhil Pilot</span><div class="pt"><div class="pico"><i class="fa fa-cubes"></i></div><a href="https://github.com/Mouse2204" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">3D-TAG + SC-RaBitQ (3DGS Retrieval)</div><div class="pmeta"><span class="pdate">2026</span><span class="prole">Sole Author</span></div><p class="pdesc">Two-tier CPU spatial-semantic indexing engine over 3D Gaussian Splatting scenes, decoupling Hot RAM (168–220 B/splat) from a 40 B Cold Cholesky Sidecar.</p><ul class="phigh"><li>0% geometric FNR/FPR via Morton support-margin BVH + 3-way QP gate</li><li>DRAM cut <b style="color:var(--c1)">14.2 GB → 5.1 GB</b> (.fast.npz + 70 B 1-bit SC-RaBitQ)</li><li><b style="color:var(--c1)">81.2 QPS</b> (33.0× vs. Brute Force), Recall@10 = 0.9150, 99.43% 3D mIoU</li></ul><div class="ptags"><span class="ptag hi">3DGS</span><span class="ptag hi">Filtered ANNS</span><span class="ptag hi">1-Bit Quantization</span><span class="ptag lg">C++ / Python</span></div></div>
+  <div class="pc feat rv"><span class="feat-badge">★ Manuscript</span><div class="pt"><div class="pico"><i class="fa fa-bolt"></i></div><a href="https://github.com/Mouse2204" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">SFC-STREAM: 3D Point Cloud Engine</div><div class="pmeta"><span class="pdate">2025–2026</span><span class="prole">Lead Developer</span></div><p class="pdesc">Parallel in-memory 3D LiDAR stream engine pairing a two-level fused 16-order 3D Hilbert FSM with a contiguous Sorted1DStateStore and Sticky LPT partitioning.</p><ul class="phigh"><li><b style="color:var(--c1)">6.08 Mpts/s</b> (8 workers) &amp; 4.89 Mpts/s across 601.2M KITTI points</li><li>286.8 MB mean RAM; outperforms 9 baselines (Faster-LIO, Indexicon, ikd-Tree)</li><li>Theorem 1 zero false dismissals; 66.3% worker dispatch reduction</li></ul><div class="ptags"><span class="ptag hi">C++</span><span class="ptag hi">OpenMP / AVX2</span><span class="ptag hi">3D Hilbert SFC</span><span class="ptag">LiDAR</span></div></div>
+  <div class="pc feat rv"><span class="feat-badge">★ Springer LNAI</span><div class="pt"><div class="pico"><i class="fa fa-satellite-dish"></i></div><a href="https://link.springer.com/chapter/10.1007/978-981-92-6513-8_25" target="_blank" class="plnk"><i class="fa fa-external-link-alt"></i></a></div><div class="pname">UAV Micro-Doppler Anti-Spoofing</div><div class="pmeta"><span class="pdate">MIWAI 2026</span><span class="prole">Co-First Author</span></div><p class="pdesc">Published in Springer LNCS/LNAI Vol. 17147 (Oral). Combines multi-order STFRFT, discrete Energy-Minimising Splines (L-BFGS-B), and Riemannian phase analysis.</p><ul class="phigh"><li><b style="color:var(--c1)">99.75%</b> accuracy on 30,000-sample Monte Carlo verification (10–30 dB SNR)</li><li>Riemannian geodesic distance cleanly separates genuine vs. spoofed drones</li></ul><div class="ptags"><span class="ptag hi">Springer LNAI</span><span class="ptag">Riemannian Manifold</span><span class="ptag">STFRFT</span><span class="ptag lg">Python</span></div></div>
 </div></div></div>
-<div class="cat-section" data-cat="iot"><div class="cat-inner"><div class="cat-head rv"><div class="cat-ico" style="background:rgba(41,121,255,.08);border:1px solid rgba(41,121,255,.2);color:var(--c2)"><i class="fa fa-broadcast-tower"></i></div><div><span class="cat-label">Category</span><span class="cat-title">IoT &amp; Edge Computing</span></div></div><div class="pgrid">
-  <div class="pc feat rv"><span class="feat-badge">★ Featured</span><div class="pt"><div class="pico"><i class="fa fa-broadcast-tower"></i></div><a href="https://github.com/Mouse2204/IoT_Data_Streaming_Test05" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">IoT Data Streaming Platform</div><div class="pmeta"><span class="pdate">Jan 2026</span><span class="prole">Lead</span></div><p class="pdesc">Full edge-to-lakehouse pipeline. EdgeX Foundry abstracts device protocols, Kafka transports events, Spark/Flink process in real-time, Delta Lake/MinIO stores — all on Kubernetes.</p><ul class="phigh"><li>EdgeX: Camera + DHT11 ingestion via MQTT/HTTP</li><li>Kafka KRaft (no ZooKeeper) for event streaming</li><li>Dual processing: Spark micro-batch + Flink true-streaming</li><li>Delta Lake Silver/Gold transformations in MinIO</li><li>Full K8s deployment with Helm + StatefulSets</li></ul><div class="ptags"><span class="ptag hi">Kafka</span><span class="ptag hi">Spark</span><span class="ptag hi">Flink</span><span class="ptag hi">K8s</span><span class="ptag hi">EdgeX</span><span class="ptag">MQTT</span><span class="ptag lg">Python</span></div></div>
+
+<div class="cat-section" data-cat="data"><div class="cat-inner"><div class="cat-head rv"><div class="cat-ico" style="background:rgba(41,121,255,.08);border:1px solid rgba(41,121,255,.2);color:var(--c2)"><i class="fa fa-database"></i></div><div><span class="cat-label">Category</span><span class="cat-title">Data &amp; Geospatial Engineering</span></div></div><div class="pgrid">
+  <div class="pc feat rv"><span class="feat-badge">★ Featured</span><div class="pt"><div class="pico"><i class="fa fa-sitemap"></i></div><a href="https://github.com/Mouse2204/metadata_driven_ingestion" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">Metadata Driven Ingestion (MIND)</div><div class="pmeta"><span class="pdate">Jan 2026</span><span class="prole">Lead</span></div><p class="pdesc">JSON-driven multi-source ingestion framework outputting Delta Lake tables on S3/MinIO with idempotent MERGE semantics and automated Airflow DAGs.</p><ul class="phigh"><li>0.00% duplicate rate across 4 live feeds; cut onboarding effort by <b style="color:var(--c1)">40%</b> at VNTT</li><li>Modular connectors: PostgreSQL, MongoDB, REST APIs, S3/MinIO</li></ul><div class="ptags"><span class="ptag hi">Delta Lake</span><span class="ptag hi">MinIO</span><span class="ptag hi">Airflow</span><span class="ptag lg">Python</span></div></div>
+  <div class="pc rv"><div class="pt"><div class="pico"><i class="fa fa-map-marked-alt"></i></div><a href="https://github.com/Mouse2204/Spatial-Data-Platform" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">Spatial Data Platform</div><div class="pmeta"><span class="pdate">Jan 2026</span></div><p class="pdesc">Geospatial pipeline using PostGIS + Apache Sedona + MinIO/Delta Lake + Trino for distributed urban spatial joins and 3D coordinate queries.</p><ul class="phigh"><li>PostGIS GiST/BRIN spatial indexing</li><li>Apache Sedona distributed geospatial Spark joins</li></ul><div class="ptags"><span class="ptag">PostGIS</span><span class="ptag">Apache Sedona</span><span class="ptag hi">Trino</span><span class="ptag lg">Python</span></div></div>
+  <div class="pc rv"><div class="pt"><div class="pico"><i class="fa fa-shield-alt"></i></div><a href="https://github.com/Mouse2204/GreatExpectation-GE-" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">Automated Data Quality Framework</div><div class="pmeta"><span class="pdate">Dec 2025</span></div><p class="pdesc">Schema conformance, referential integrity, and statistical drift detection integrated with Airflow checkpoints.</p><ul class="phigh"><li>Auto-generated expectation suites from data profiling</li><li>Catches schema drift before downstream analytics</li></ul><div class="ptags"><span class="ptag hi">Data Quality</span><span class="ptag">Airflow</span><span class="ptag lg">Python</span></div></div>
 </div></div></div>
-<div class="cat-section" data-cat="ml"><div class="cat-inner"><div class="cat-head rv"><div class="cat-ico" style="background:rgba(162,89,255,.08);border:1px solid rgba(162,89,255,.2);color:var(--c4)"><i class="fa fa-brain"></i></div><div><span class="cat-label">Category</span><span class="cat-title">Machine Learning &amp; AI</span></div></div><div class="pgrid">
-  <div class="pc feat rv"><span class="feat-badge">★ Featured</span><div class="pt"><div class="pico"><i class="fa fa-user-secret"></i></div><a href="https://github.com/Mouse2204/DeepFake-Detection" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">DeepFake Detection System</div><div class="pmeta"><span class="pdate">May 2025</span><span class="prole">Lead</span></div><p class="pdesc">Three-stage deep learning pipeline. MTCNN extracts face crops, CNN classifies frames, LSTM captures temporal inconsistencies. Trained on 10,000+ videos, 90–92% precision.</p><ul class="phigh"><li>MTCNN face detection with alignment and landmark normalisation</li><li>Custom CNN fine-tuned on deepfake-specific artifacts</li><li>Bi-directional LSTM for temporal coherence analysis</li><li>Inference: 15 FPS on GPU</li></ul><div class="ptags"><span class="ptag">MTCNN</span><span class="ptag">CNN</span><span class="ptag">LSTM</span><span class="ptag">PyTorch</span><span class="ptag lg">Python</span></div></div>
-  <div class="pc rv"><div class="pt"><div class="pico"><i class="fa fa-film"></i></div><a href="https://github.com/Mouse2204/HybridRecommenderSystem_RealTimeBidding" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">Hybrid Recommender + RTB</div><div class="pmeta"><span class="pdate">Nov 2025</span></div><p class="pdesc">KB + CB + Collaborative Filtering (ALS via PySpark) with Real-Time Bidding auction layer. 1,000+ movie dataset with NDCG@10 and MAP evaluation metrics.</p><ul class="phigh"><li>ALS collaborative filtering with implicit feedback</li><li>TF-IDF content similarity with cosine distance ranking</li><li>RTB second-price auction simulation</li></ul><div class="ptags"><span class="ptag hi">PySpark</span><span class="ptag">Pandas</span><span class="ptag">RTB</span><span class="ptag">ALS</span><span class="ptag lg">Python</span></div></div>
-  <div class="pc rv"><div class="pt"><div class="pico"><i class="fa fa-microchip"></i></div><a href="https://github.com/Mouse2204/MIPS-CNN" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">MIPS — CNN</div><div class="pmeta"><span class="pdate">Mar 2025</span></div><p class="pdesc">CNN implemented at MIPS assembly level — Conv2D, ReLU, MaxPool in pure assembly. Bridges low-level hardware architecture with ML inference concepts.</p><ul class="phigh"><li>Conv2D, ReLU, MaxPool layers in MIPS assembly</li><li>Matrix multiplication optimised with loop unrolling</li></ul><div class="ptags"><span class="ptag">CNN</span><span class="ptag">MIPS Assembly</span><span class="ptag re">Hardware</span></div></div>
+
+<div class="cat-section" data-cat="iot"><div class="cat-inner"><div class="cat-head rv"><div class="cat-ico" style="background:rgba(162,89,255,.08);border:1px solid rgba(162,89,255,.2);color:var(--c4)"><i class="fa fa-broadcast-tower"></i></div><div><span class="cat-label">Category</span><span class="cat-title">Edge-to-Lakehouse Streaming</span></div></div><div class="pgrid">
+  <div class="pc feat rv"><span class="feat-badge">★ Testbed</span><div class="pt"><div class="pico"><i class="fa fa-broadcast-tower"></i></div><a href="https://github.com/Mouse2204/IoT_Data_Streaming_Test05" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">Edge-to-Lakehouse Streaming Testbed</div><div class="pmeta"><span class="pdate">Jun–Dec 2025</span><span class="prole">Lead</span></div><p class="pdesc">Hardware-in-the-loop streaming testbed connecting embedded Linux nodes (Raspberry Pi 4, EdgeX Foundry) to Kafka KRaft, Spark/Flink, Trino, and Delta Lake on Kubernetes.</p><ul class="phigh"><li>Dual execution: Spark micro-batch + Flink stateful streaming</li><li>Full Kubernetes deployment with Helm + StatefulSets</li></ul><div class="ptags"><span class="ptag hi">Kafka</span><span class="ptag hi">Flink</span><span class="ptag hi">Spark</span><span class="ptag hi">K8s</span><span class="ptag">EdgeX</span></div></div>
 </div></div></div>
-<div class="cat-section" data-cat="algo"><div class="cat-inner"><div class="cat-head rv"><div class="cat-ico" style="background:rgba(255,74,110,.08);border:1px solid rgba(255,74,110,.2);color:var(--c3)"><i class="fa fa-project-diagram"></i></div><div><span class="cat-label">Category</span><span class="cat-title">Algorithms &amp; Systems</span></div></div><div class="pgrid">
-  <div class="pc rv"><div class="pt"><div class="pico"><i class="fa fa-chess-board"></i></div><a href="https://github.com/Mouse2204/Gomoku-Game" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">Gomoku Game</div><div class="pmeta"><span class="pdate">Mar 2025</span></div><p class="pdesc">Five-in-a-Row AI in C++. Minimax + alpha-beta pruning (~70% node reduction). Custom heuristic evaluation, iterative deepening, configurable 15×15/19×19 boards.</p><ul class="phigh"><li>Alpha-beta pruning reduces search nodes by ~70%</li><li>Iterative deepening for time-limited search</li></ul><div class="ptags"><span class="ptag">Minimax</span><span class="ptag">Alpha-Beta</span><span class="ptag re">Game AI</span><span class="ptag lg">C++</span></div></div>
-  <div class="pc rv"><div class="pt"><div class="pico"><i class="fa fa-route"></i></div><a href="https://github.com/Mouse2204/BellmanFord" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">Bellman-Ford + TSP</div><div class="pmeta"><span class="pdate">Mar 2025</span></div><p class="pdesc">Bellman-Ford SSSP with negative cycle detection. TSP: nearest-neighbour, 2-opt local search, held-karp DP (exact for n≤20).</p><ul class="phigh"><li>Bellman-Ford with negative cycle detection</li><li>TSP: exact DP + 2-opt heuristic for large n</li></ul><div class="ptags"><span class="ptag">Graph Theory</span><span class="ptag">TSP</span><span class="ptag">DP</span><span class="ptag re">Algorithms</span></div></div>
-  <div class="pc rv"><div class="pt"><div class="pico"><i class="fa fa-sort-amount-up"></i></div><a href="https://github.com/Mouse2204/TowerOfHanoi" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">Tower of Hanoi</div><div class="pmeta"><span class="pdate">Mar 2025</span></div><p class="pdesc">Recursive and iterative (frame-Stewart) implementations with animated console step visualizer. Complexity analysis: T(n) = 2ⁿ - 1 proof.</p><ul class="phigh"><li>Recursive and iterative implementations</li><li>Animated console visualizer + complexity proof</li></ul><div class="ptags"><span class="ptag">Recursion</span><span class="ptag re">Algorithms</span></div></div>
+
+<div class="cat-section" data-cat="ml"><div class="cat-inner"><div class="cat-head rv"><div class="cat-ico" style="background:rgba(255,74,110,.08);border:1px solid rgba(255,74,110,.2);color:var(--c3)"><i class="fa fa-brain"></i></div><div><span class="cat-label">Category</span><span class="cat-title">ML Systems &amp; Core Algorithms</span></div></div><div class="pgrid">
+  <div class="pc rv"><div class="pt"><div class="pico"><i class="fa fa-user-secret"></i></div><a href="https://github.com/Mouse2204/DeepFake-Detection" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">DeepFake Detection System</div><div class="pmeta"><span class="pdate">May 2025</span></div><p class="pdesc">MTCNN + CNN + Bi-LSTM temporal pipeline trained on 10,000+ videos (90–92% precision).</p><div class="ptags"><span class="ptag">PyTorch</span><span class="ptag">CNN / LSTM</span></div></div>
+  <div class="pc rv"><div class="pt"><div class="pico"><i class="fa fa-chess-board"></i></div><a href="https://github.com/Mouse2204/Gomoku-Game" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">C++ Minimax &amp; Alpha-Beta Engine</div><div class="pmeta"><span class="pdate">Mar 2025</span></div><p class="pdesc">Iterative-deepening game-tree search in C++ reducing explored nodes by ~70%.</p><div class="ptags"><span class="ptag lg">C++</span><span class="ptag re">Algorithms</span></div></div>
+  <div class="pc rv"><div class="pt"><div class="pico"><i class="fa fa-microchip"></i></div><a href="https://github.com/Mouse2204/MIPS-CNN" target="_blank" class="plnk"><i class="fab fa-github"></i></a></div><div class="pname">MIPS Assembly CNN</div><div class="pmeta"><span class="pdate">Mar 2025</span></div><p class="pdesc">Conv2D, ReLU, and MaxPool implemented from scratch in MIPS assembly with loop unrolling.</p><div class="ptags"><span class="ptag">MIPS Assembly</span><span class="ptag re">Architecture</span></div></div>
 </div></div></div>
-<div style="text-align:center;padding:3rem 2rem;background:var(--bg)"><p style="font-size:.85rem;color:var(--txt);margin-bottom:1.5rem">More repos: TestGit, Lab2, STM32LAB1, HRB, vnpt-ai and others on GitHub</p><a href="https://github.com/Mouse2204?tab=repositories" target="_blank" class="btn btno"><i class="fab fa-github"></i> View All 20 Repos on GitHub</a></div>
-<footer><div class="ftc">Lê Thanh Bình © 2026 · <a href="javascript:void(0)" onclick="goPage('home')">Back to Portfolio</a></div><div class="fts"><a href="https://github.com/Mouse2204" target="_blank" class="fta"><i class="fab fa-github"></i></a><a href="https://www.linkedin.com/in/thanhbinhdata" target="_blank" class="fta"><i class="fab fa-linkedin-in"></i></a><a href="/cdn-cgi/l/email-protection#68040d1c0a5a5a585c280f05090104460b0705" class="fta"><i class="fa fa-envelope"></i></a></div></footer>
+
+<div style="text-align:center;padding:3rem 2rem;background:var(--bg)"><a href="https://github.com/Mouse2204?tab=repositories" target="_blank" class="btn btno"><i class="fab fa-github"></i> View All Repositories on GitHub</a></div>
+<footer><div class="ftc">Le Thanh Binh © 2026 · <a href="javascript:void(0)" onclick="goPage('home')">Back to Portfolio</a></div><div class="fts"><a href="https://github.com/Mouse2204" target="_blank" class="fta"><i class="fab fa-github"></i></a><a href="https://www.linkedin.com/in/l%C3%AA-thanh-b%C3%ACnh-863431359/" target="_blank" class="fta"><i class="fab fa-linkedin-in"></i></a><a href="mailto:letb2204@gmail.com" class="fta"><i class="fa fa-envelope"></i></a></div></footer>
 </div>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
 const PAGES=['home','stack','projects'];
 let cur='home',agcOk=false,tickOk=false,portalOk=false;
 function goPage(n){
@@ -468,7 +537,7 @@ window.addEventListener('popstate',()=>{const h=(location.hash||'').replace('#',
   if(!d)return;let mx=0,my=0,rx=0,ry=0;
   document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;d.style.opacity='1';r.style.opacity='1';d.style.transform=`translate(${mx}px,${my}px) translate(-50%,-50%)`});
   document.addEventListener('mouseleave',()=>{d.style.opacity='0';r.style.opacity='0'});
-  function hookHover(){document.querySelectorAll('a,button,.pcard,.sc,.cert,.tick-item,.tcard,.pc,.nback,.nbtn,.ftab').forEach(el=>{el.addEventListener('mouseenter',()=>r.classList.add('big'));el.addEventListener('mouseleave',()=>r.classList.remove('big'))})}
+  function hookHover(){document.querySelectorAll('a,button,.pcard,.sc,.cert,.tick-item,.tcard,.pc,.pub-card,.nback,.nbtn,.ftab').forEach(el=>{el.addEventListener('mouseenter',()=>r.classList.add('big'));el.addEventListener('mouseleave',()=>r.classList.remove('big'))})}
   hookHover();setInterval(hookHover,2500);
   (function lp(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;r.style.transform=`translate(${rx}px,${ry}px) translate(-50%,-50%)`;requestAnimationFrame(lp)})();
 })();
@@ -515,15 +584,22 @@ function initAGC(){
   })();
   // typed
   const el=document.getElementById('typed');
-  const ph=['Building Data Pipelines at Scale','IoT Streaming · Edge → Cloud','ML Research @ HCMUT Lab','Kafka · Spark · MinIO · K8s','20 Public Repos on GitHub','Open to Intern DE Roles'];
+  const ph=[
+    'Spatial Big Data & Spatial-Semantic Indexing',
+    'C++/OpenMP/AVX2 · 6.08 Mpts/s 3D Point Streams',
+    'Published Author — Springer LNCS/LNAI (MIWAI 2026)',
+    'Data Engineer @ Ampere Computing (>1 TB Lakehouse)',
+    '3D-TAG + SC-RaBitQ · Certified 3DGS Retrieval',
+    'Prospective MPhil → PhD Researcher (2027–2028)'
+  ];
   let pi=0,ci=0,del=false,w=0;
-  function tick(){const p=ph[pi];if(!del){el.textContent=p.slice(0,++ci);if(ci===p.length){del=true;w=55}}else{if(w-->0){setTimeout(tick,28);return}el.textContent=p.slice(0,--ci);if(ci===0){del=false;pi=(pi+1)%ph.length}}setTimeout(tick,del?35:72)}
+  function tick(){const p=ph[pi];if(!del){el.textContent=p.slice(0,++ci);if(ci===p.length){del=true;w=55}}else{if(w-->0){setTimeout(tick,28);return}el.textContent=p.slice(0,--ci);if(ci===0){del=false;pi=(pi+1)%ph.length}}setTimeout(tick,del?35:68)}
   setTimeout(tick,900);
 }
 
 // ticker
 function initTicker(){
-  const its=[{icon:'fa-database',label:'Data'},{icon:'fa-brain',label:'AI/ML'},{icon:'fa-cloud',label:'Cloud'},{icon:'fa-server',label:'System'},{icon:'fa-stream',label:'Streaming'},{icon:'fa-microchip',label:'IoT'},{icon:'fa-project-diagram',label:'Pipeline'},{icon:'fa-layer-group',label:'Lakehouse'},{icon:'fa-chart-line',label:'Analytics'},{icon:'fa-cube',label:'Container'},{icon:'fa-network-wired',label:'Network'},{icon:'fa-robot',label:'ML Agent'},{icon:'fa-infinity',label:'Big Data'},{icon:'fa-code',label:'Code'},{icon:'fa-sitemap',label:'Architecture'},{icon:'fa-broadcast-tower',label:'Edge'}];
+  const its=[{icon:'fa-cubes',label:'3D Indexing'},{icon:'fa-database',label:'Lakehouse'},{icon:'fa-bolt',label:'C++ / AVX2'},{icon:'fa-map-marked-alt',label:'Geospatial'},{icon:'fa-stream',label:'Streaming'},{icon:'fa-project-diagram',label:'Filtered ANNS'},{icon:'fa-layer-group',label:'Delta Lake'},{icon:'fa-satellite-dish',label:'Radar / Spline'},{icon:'fa-server',label:'Systems'},{icon:'fa-infinity',label:'Big Data'},{icon:'fa-code',label:'NumPy C-API'},{icon:'fa-sitemap',label:'Hilbert SFC'}];
   function build(el){its.forEach(({icon,label})=>{const d=document.createElement('div');d.className='tick-item';d.innerHTML=`<div class="tick-circle"><i class="fa ${icon}"></i></div><span class="tick-label">${label}</span>`;el.appendChild(d)})}
   build(document.getElementById('t1'));build(document.getElementById('t2'));
   (function wave(){const t=Date.now()*.001;document.querySelectorAll('.tick-item').forEach((el,i)=>{const ph=(i%its.length)*.45;const s=Math.sin(t*.85+ph);el.style.setProperty('--ty',(s*16)+'px');el.style.setProperty('--sc',(.88+.12*(s*.5+.5)))});requestAnimationFrame(wave)})();
@@ -553,34 +629,7 @@ function animateBars(){document.querySelectorAll('#page-stack .prof-fill').forEa
 
 // filter
 function filterCat(cat,btn){document.querySelectorAll('#page-projects .ftab').forEach(t=>t.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('#page-projects .cat-section').forEach(s=>{s.style.display=(cat==='all'||s.dataset.cat===cat)?'':'none'})}
-
-// contact form — Formspree
-async function submitForm(e){
-  e.preventDefault();
-  const form=e.target;
-  const btn=form.querySelector('button[type=submit]');
-  const ok=document.getElementById('fok');
-  const err=document.getElementById('ferr');
-  btn.disabled=true;btn.innerHTML='<i class="fa fa-spinner fa-spin"></i> Sending...';
-  if(err)err.style.display='none';
-  try{
-    const res=await fetch('https://formspree.io/f/YOUR_FORM_ID',{
-      method:'POST',
-      headers:{'Accept':'application/json'},
-      body:new FormData(form)
-    });
-    if(res.ok){
-      ok.style.display='block';
-      ok.textContent='✓ Sent — I\'ll reply soon!';
-      form.reset();
-    } else {
-      if(err)err.style.display='block';
-    }
-  } catch(ex){
-    if(err)err.style.display='block';
-  }
-  btn.disabled=false;btn.innerHTML='<i class="fa fa-paper-plane"></i> Send';
-}
 </script>
 </body>
 </html>
+
